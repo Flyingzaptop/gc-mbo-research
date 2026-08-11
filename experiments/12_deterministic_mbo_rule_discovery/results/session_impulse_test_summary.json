@@ -1,0 +1,118 @@
+{
+  "rules": 432,
+  "ledger_rows": 2997,
+  "qualified_rules": 0,
+  "qualification": ">=6/8 positive months, all months traded, positive total, >=80 trades, PF>1",
+  "top": [
+    {
+      "rule_id": "IMP_london_to_comex_continue_m200_flow_h180_s0",
+      "trades": 5,
+      "total_pnl": 155.4000000000001,
+      "mean_pnl": 31.08000000000002,
+      "win_rate": 1.0,
+      "profit_factor": null,
+      "positive_months": 1,
+      "months_traded": 1,
+      "worst_month": 155.4000000000001
+    },
+    {
+      "rule_id": "IMP_london_to_comex_continue_m200_none_h180_s0",
+      "trades": 7,
+      "total_pnl": 152.59999999999945,
+      "mean_pnl": 21.799999999999923,
+      "win_rate": 0.8571428571428571,
+      "profit_factor": 6.8918918918917464,
+      "positive_months": 1,
+      "months_traded": 1,
+      "worst_month": 152.59999999999945
+    },
+    {
+      "rule_id": "IMP_opening_drive_fade_m25_none_h300_s0",
+      "trades": 16,
+      "total_pnl": 151.900000000001,
+      "mean_pnl": 9.493750000000063,
+      "win_rate": 0.5,
+      "profit_factor": 4.353200883002216,
+      "positive_months": 1,
+      "months_traded": 1,
+      "worst_month": 151.900000000001
+    },
+    {
+      "rule_id": "IMP_opening_drive_fade_m25_none_h180_s0",
+      "trades": 16,
+      "total_pnl": 144.80000000000064,
+      "mean_pnl": 9.05000000000004,
+      "win_rate": 0.5625,
+      "profit_factor": 3.170914542728651,
+      "positive_months": 1,
+      "months_traded": 1,
+      "worst_month": 144.80000000000064
+    },
+    {
+      "rule_id": "IMP_london_to_comex_continue_m25_flow_h180_s0",
+      "trades": 11,
+      "total_pnl": 128.49999999999955,
+      "mean_pnl": 11.68181818181814,
+      "win_rate": 0.7272727272727273,
+      "profit_factor": 2.3085539714867593,
+      "positive_months": 1,
+      "months_traded": 1,
+      "worst_month": 128.49999999999955
+    },
+    {
+      "rule_id": "IMP_opening_drive_fade_m50_none_h180_s0",
+      "trades": 11,
+      "total_pnl": 97.60000000000036,
+      "mean_pnl": 8.872727272727305,
+      "win_rate": 0.5454545454545454,
+      "profit_factor": 3.904761904761963,
+      "positive_months": 1,
+      "months_traded": 1,
+      "worst_month": 97.60000000000036
+    },
+    {
+      "rule_id": "IMP_london_to_comex_continue_m25_none_h180_s0",
+      "trades": 19,
+      "total_pnl": 95.69999999999891,
+      "mean_pnl": 5.0368421052631005,
+      "win_rate": 0.5789473684210527,
+      "profit_factor": 1.5058139534883657,
+      "positive_months": 1,
+      "months_traded": 1,
+      "worst_month": 95.69999999999891
+    },
+    {
+      "rule_id": "IMP_opening_drive_fade_m100_none_h180_s0",
+      "trades": 9,
+      "total_pnl": 95.30000000000109,
+      "mean_pnl": 10.58888888888901,
+      "win_rate": 0.5555555555555556,
+      "profit_factor": 4.403571428571578,
+      "positive_months": 1,
+      "months_traded": 1,
+      "worst_month": 95.30000000000109
+    },
+    {
+      "rule_id": "IMP_overnight_continue_m100_none_h300_s0",
+      "trades": 5,
+      "total_pnl": 80.99999999999955,
+      "mean_pnl": 16.19999999999991,
+      "win_rate": 1.0,
+      "profit_factor": null,
+      "positive_months": 1,
+      "months_traded": 1,
+      "worst_month": 80.99999999999955
+    },
+    {
+      "rule_id": "IMP_overnight_continue_m50_none_h300_s0",
+      "trades": 5,
+      "total_pnl": 80.99999999999955,
+      "mean_pnl": 16.19999999999991,
+      "win_rate": 1.0,
+      "profit_factor": null,
+      "positive_months": 1,
+      "months_traded": 1,
+      "worst_month": 80.99999999999955
+    }
+  ]
+}

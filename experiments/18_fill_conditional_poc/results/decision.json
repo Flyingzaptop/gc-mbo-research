@@ -1,0 +1,16 @@
+{
+  "primary_policy": {
+    "action": "no_trade",
+    "threshold_attempt_ev_usd": null,
+    "quantile": null,
+    "lcb99": 0.0
+  },
+  "no_trade_baseline_lcb": 0.0,
+  "exploratory_threshold_attempt_ev_usd": -0.1649949191496814,
+  "threshold_source": "walk-forward January-May, latency 50ms",
+  "development_months": [
+    202606,
+    202607
+  ],
+  "untouched_test": null
+}

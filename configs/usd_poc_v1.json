@@ -1,0 +1,51 @@
+{
+  "name": "Price-VWAP U/S/D PoC v1",
+  "seed": 42,
+  "splits": {
+    "train": "2025-10 through 2026-05",
+    "validation": "2026-06",
+    "test": "2026-07"
+  },
+  "market": {
+    "price": "reconstructed Mid",
+    "rolling_vwap_seconds": 300,
+    "cadence_seconds": 1,
+    "cross_confirmation_ticks": 1.0,
+    "cross_confirmation_seconds": 2
+  },
+  "labels": {
+    "u_end": "last occurrence of the completed episode global maximum absolute gap",
+    "s_center": "cumulative executed-trade VWAP from U end, with cumulative Mid-TWAP until first trade",
+    "d_trigger_fraction_of_peak_gap": 0.2
+  },
+  "mechanical_vwaps": {
+    "horizons_seconds": [5, 15, 30, 60, 75, 120, 150],
+    "worlds": ["expiry-only", "flat-current-Mid"],
+    "future_volume_scales": [0.5, 1.0, 2.0]
+  },
+  "model": {
+    "architecture": "dual causal TCN",
+    "context_seconds": 300,
+    "episode_tail_seconds": 300,
+    "channels": 64,
+    "kernel_size": 3,
+    "dropout": 0.1,
+    "fusion_hidden": 128,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "max_epochs": 8,
+    "early_stopping_patience": 2,
+    "batch_size": 128
+  },
+  "execution_diagnostic": {
+    "venue": "Databento GC BBO proxy for cTrader XAUUSD",
+    "position_lots": 0.01,
+    "quantity_oz": 1.0,
+    "latency_ms": 50,
+    "commission_usd_per_side": 0.25,
+    "entry": "first predicted non-U phase, fade Price-VWAP deviation",
+    "exit": "next raw Price-VWAP crossing",
+    "max_trades_per_episode": 1,
+    "orders": "research simulation only; never send real or demo orders"
+  }
+}

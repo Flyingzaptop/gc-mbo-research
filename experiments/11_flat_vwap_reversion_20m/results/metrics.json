@@ -1,0 +1,737 @@
+{
+  "protocol": {
+    "window_seconds": 1200,
+    "projection_horizons_seconds": [
+      60,
+      120,
+      180,
+      240,
+      300
+    ],
+    "maximum_projection_fan_gap_ticks": 1.0,
+    "minimum_price_gap_ticks": 20.0,
+    "persistence_seconds": 10,
+    "session_geometry": "session -> rolling -> price, or reversed",
+    "entry": "10th qualifying 1s cadence row; corresponding BBO side",
+    "exits": [
+      "rolling",
+      "projected_300s"
+    ],
+    "commission_per_side_usd": 0.25,
+    "position_oz": 1.0,
+    "warning": "CME GC historical diagnostic; not cTrader execution and no orders."
+  },
+  "active_days": {
+    "train": 200,
+    "validation": 23,
+    "test": 23
+  },
+  "sequential": {
+    "train": {
+      "0": {
+        "rolling": {
+          "trades": 372,
+          "trades_per_active_day": 1.86,
+          "crossed_pct": 98.9247311827957,
+          "crossed_within_pct": {
+            "30": 1.881720430107527,
+            "60": 6.182795698924731,
+            "120": 14.24731182795699,
+            "300": 40.32258064516129,
+            "600": 59.67741935483871,
+            "1800": 96.23655913978494
+          },
+          "duration_seconds": {
+            "median": 455.0,
+            "p75": 842.5,
+            "p90": 1204.0000000000007,
+            "p95": 1536.8999999999996,
+            "maximum": 3184
+          },
+          "net_pnl_usd": {
+            "total": -428.4000000000033,
+            "per_active_day": -2.1420000000000163,
+            "mean": -1.1516129032258153,
+            "median": 0.7999999999997272,
+            "win_rate_pct": 58.06451612903226,
+            "profit_factor": 0.4450777202072464,
+            "p05": -11.489999999999554,
+            "worst": -30.699999999999818
+          },
+          "risk_usd": {
+            "median_mae": -3.399999999999636,
+            "p10_mae": -12.090000000000327,
+            "p05_mae": -17.789999999999736,
+            "worst_mae": -41.80000000000018,
+            "median_mfe": 1.2000000000002728,
+            "p90_mfe": 2.199999999999818,
+            "mae_below_minus_2_pct": 68.27956989247312,
+            "mae_below_minus_5_pct": 34.40860215053764
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.5631267908429436,
+            "median_target_outward_drift_ticks_at_exit": 8.941305374273725,
+            "p90_target_outward_drift_ticks_at_exit": 82.7913578191102,
+            "median_actual_rolling_outward_shift_300s_ticks": 1.5740781614204025,
+            "p90_actual_rolling_outward_shift_300s_ticks": 13.144629138501832,
+            "median_actual_price_continuation_300s_ticks": -0.49999999999272404
+          }
+        },
+        "projected_300s": {
+          "trades": 372,
+          "trades_per_active_day": 1.86,
+          "crossed_pct": 99.19354838709677,
+          "crossed_within_pct": {
+            "30": 0.8064516129032258,
+            "60": 5.10752688172043,
+            "120": 13.440860215053762,
+            "300": 41.66666666666667,
+            "600": 72.31182795698925,
+            "1800": 98.38709677419355
+          },
+          "duration_seconds": {
+            "median": 380.0,
+            "p75": 637.75,
+            "p90": 915.9000000000001,
+            "p95": 1158.3999999999999,
+            "maximum": 2069
+          },
+          "net_pnl_usd": {
+            "total": -397.600000000004,
+            "per_active_day": -1.98800000000002,
+            "mean": -1.068817204301086,
+            "median": 0.3999999999996362,
+            "win_rate_pct": 54.03225806451613,
+            "profit_factor": 0.4396843291995444,
+            "p05": -9.145000000000119,
+            "worst": -32.29999999999973
+          },
+          "risk_usd": {
+            "median_mae": -3.199999999999818,
+            "p10_mae": -10.590000000000327,
+            "p05_mae": -14.969999999999981,
+            "worst_mae": -41.80000000000018,
+            "median_mfe": 0.9500000000002728,
+            "p90_mfe": 2.300000000000182,
+            "mae_below_minus_2_pct": 68.01075268817203,
+            "mae_below_minus_5_pct": 31.451612903225808
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.5600417532098163,
+            "median_target_outward_drift_ticks_at_exit": 13.7835300316533,
+            "p90_target_outward_drift_ticks_at_exit": 73.5489624632583,
+            "median_actual_rolling_outward_shift_300s_ticks": 1.5740781614204025,
+            "p90_actual_rolling_outward_shift_300s_ticks": 13.144629138501832,
+            "median_actual_price_continuation_300s_ticks": -0.49999999999272404
+          }
+        }
+      },
+      "1": {
+        "rolling": {
+          "trades": 372,
+          "trades_per_active_day": 1.86,
+          "crossed_pct": 98.9247311827957,
+          "crossed_within_pct": {
+            "30": 2.1505376344086025,
+            "60": 6.182795698924731,
+            "120": 14.24731182795699,
+            "300": 40.32258064516129,
+            "600": 59.67741935483871,
+            "1800": 96.23655913978494
+          },
+          "duration_seconds": {
+            "median": 454.0,
+            "p75": 841.5,
+            "p90": 1203.0000000000007,
+            "p95": 1535.8999999999996,
+            "maximum": 3183
+          },
+          "net_pnl_usd": {
+            "total": -431.89999999999645,
+            "per_active_day": -2.159499999999982,
+            "mean": -1.1610215053763346,
+            "median": 0.8000000000001819,
+            "win_rate_pct": 57.795698924731184,
+            "profit_factor": 0.4429971627547119,
+            "p05": -11.634999999999673,
+            "worst": -30.799999999999727
+          },
+          "risk_usd": {
+            "median_mae": -3.350000000000364,
+            "p10_mae": -12.179999999999836,
+            "p05_mae": -17.735000000000035,
+            "worst_mae": -41.899999999999636,
+            "median_mfe": 1.199999999999818,
+            "p90_mfe": 2.199999999999818,
+            "mae_below_minus_2_pct": 69.35483870967742,
+            "mae_below_minus_5_pct": 34.67741935483871
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.5767395844534349,
+            "median_target_outward_drift_ticks_at_exit": 8.941305374273725,
+            "p90_target_outward_drift_ticks_at_exit": 82.7913578191102,
+            "median_actual_rolling_outward_shift_300s_ticks": 1.5740781614204025,
+            "p90_actual_rolling_outward_shift_300s_ticks": 13.144629138501832,
+            "median_actual_price_continuation_300s_ticks": -0.49999999999272404
+          }
+        },
+        "projected_300s": {
+          "trades": 372,
+          "trades_per_active_day": 1.86,
+          "crossed_pct": 99.19354838709677,
+          "crossed_within_pct": {
+            "30": 1.3440860215053763,
+            "60": 5.10752688172043,
+            "120": 13.440860215053762,
+            "300": 41.935483870967744,
+            "600": 72.31182795698925,
+            "1800": 98.38709677419355
+          },
+          "duration_seconds": {
+            "median": 379.0,
+            "p75": 636.75,
+            "p90": 914.9000000000001,
+            "p95": 1157.3999999999999,
+            "maximum": 2068
+          },
+          "net_pnl_usd": {
+            "total": -401.0999999999972,
+            "per_active_day": -2.005499999999986,
+            "mean": -1.0782258064516053,
+            "median": 0.3000000000001819,
+            "win_rate_pct": 54.03225806451613,
+            "profit_factor": 0.43657817109145053,
+            "p05": -9.345000000000345,
+            "worst": -32.399999999999636
+          },
+          "risk_usd": {
+            "median_mae": -3.199999999999818,
+            "p10_mae": -10.689999999999781,
+            "p05_mae": -15.025000000000182,
+            "worst_mae": -41.899999999999636,
+            "median_mfe": 0.8999999999996362,
+            "p90_mfe": 2.300000000000182,
+            "mae_below_minus_2_pct": 68.81720430107528,
+            "mae_below_minus_5_pct": 31.72043010752688
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.572296297545563,
+            "median_target_outward_drift_ticks_at_exit": 13.7835300316533,
+            "p90_target_outward_drift_ticks_at_exit": 73.5489624632583,
+            "median_actual_rolling_outward_shift_300s_ticks": 1.5740781614204025,
+            "p90_actual_rolling_outward_shift_300s_ticks": 13.144629138501832,
+            "median_actual_price_continuation_300s_ticks": -0.49999999999272404
+          }
+        }
+      }
+    },
+    "validation": {
+      "0": {
+        "rolling": {
+          "trades": 46,
+          "trades_per_active_day": 2.0,
+          "crossed_pct": 100.0,
+          "crossed_within_pct": {
+            "30": 0.0,
+            "60": 0.0,
+            "120": 10.869565217391305,
+            "300": 28.26086956521739,
+            "600": 47.82608695652174,
+            "1800": 95.65217391304348
+          },
+          "duration_seconds": {
+            "median": 626.5,
+            "p75": 956.5,
+            "p90": 1397.0,
+            "p95": 1736.0,
+            "maximum": 2396
+          },
+          "net_pnl_usd": {
+            "total": -50.000000000005,
+            "per_active_day": -2.1739130434784784,
+            "mean": -1.0869565217392392,
+            "median": 0.24999999999954525,
+            "win_rate_pct": 54.347826086956516,
+            "profit_factor": 0.47089947089943834,
+            "p05": -8.850000000000364,
+            "worst": -11.599999999999454
+          },
+          "risk_usd": {
+            "median_mae": -3.849999999999909,
+            "p10_mae": -11.44999999999959,
+            "p05_mae": -13.000000000000227,
+            "worst_mae": -18.0,
+            "median_mfe": 1.0499999999999545,
+            "p90_mfe": 2.349999999999909,
+            "mae_below_minus_2_pct": 73.91304347826086,
+            "mae_below_minus_5_pct": 39.130434782608695
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.8580196898371923,
+            "median_target_outward_drift_ticks_at_exit": 11.949738291787071,
+            "p90_target_outward_drift_ticks_at_exit": 86.25557946991648,
+            "median_actual_rolling_outward_shift_300s_ticks": 2.168994186965847,
+            "p90_actual_rolling_outward_shift_300s_ticks": 14.45438836467929,
+            "median_actual_price_continuation_300s_ticks": 3.7500000000045475
+          }
+        },
+        "projected_300s": {
+          "trades": 46,
+          "trades_per_active_day": 2.0,
+          "crossed_pct": 100.0,
+          "crossed_within_pct": {
+            "30": 0.0,
+            "60": 0.0,
+            "120": 10.869565217391305,
+            "300": 34.78260869565217,
+            "600": 65.21739130434783,
+            "1800": 100.0
+          },
+          "duration_seconds": {
+            "median": 471.0,
+            "p75": 693.0,
+            "p90": 1227.0,
+            "p95": 1360.5,
+            "maximum": 1793
+          },
+          "net_pnl_usd": {
+            "total": -54.10000000000127,
+            "per_active_day": -2.3521739130435337,
+            "mean": -1.1760869565217669,
+            "median": -0.15000000000009095,
+            "win_rate_pct": 45.65217391304348,
+            "profit_factor": 0.42139037433154847,
+            "p05": -8.525000000000205,
+            "worst": -12.399999999999636
+          },
+          "risk_usd": {
+            "median_mae": -3.700000000000273,
+            "p10_mae": -11.000000000000227,
+            "p05_mae": -12.775000000000091,
+            "worst_mae": -18.0,
+            "median_mfe": 0.8999999999998636,
+            "p90_mfe": 2.399999999999636,
+            "mae_below_minus_2_pct": 73.91304347826086,
+            "mae_below_minus_5_pct": 36.95652173913043
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.8597915213758824,
+            "median_target_outward_drift_ticks_at_exit": 15.890969739598404,
+            "p90_target_outward_drift_ticks_at_exit": 85.2133846786569,
+            "median_actual_rolling_outward_shift_300s_ticks": 2.168994186965847,
+            "p90_actual_rolling_outward_shift_300s_ticks": 14.45438836467929,
+            "median_actual_price_continuation_300s_ticks": 3.7500000000045475
+          }
+        }
+      },
+      "1": {
+        "rolling": {
+          "trades": 46,
+          "trades_per_active_day": 2.0,
+          "crossed_pct": 100.0,
+          "crossed_within_pct": {
+            "30": 0.0,
+            "60": 0.0,
+            "120": 10.869565217391305,
+            "300": 28.26086956521739,
+            "600": 47.82608695652174,
+            "1800": 95.65217391304348
+          },
+          "duration_seconds": {
+            "median": 625.5,
+            "p75": 955.5,
+            "p90": 1396.0,
+            "p95": 1735.0,
+            "maximum": 2395
+          },
+          "net_pnl_usd": {
+            "total": -48.70000000000664,
+            "per_active_day": -2.1173913043481147,
+            "mean": -1.0586956521740574,
+            "median": 0.2999999999992724,
+            "win_rate_pct": 52.17391304347826,
+            "profit_factor": 0.4862869198311743,
+            "p05": -8.850000000000364,
+            "worst": -11.599999999999454
+          },
+          "risk_usd": {
+            "median_mae": -3.849999999999909,
+            "p10_mae": -11.149999999999864,
+            "p05_mae": -13.000000000000227,
+            "worst_mae": -18.09999999999991,
+            "median_mfe": 1.0499999999999545,
+            "p90_mfe": 2.399999999999636,
+            "mae_below_minus_2_pct": 69.56521739130434,
+            "mae_below_minus_5_pct": 39.130434782608695
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.899850577617599,
+            "median_target_outward_drift_ticks_at_exit": 11.949738291787071,
+            "p90_target_outward_drift_ticks_at_exit": 86.25557946991648,
+            "median_actual_rolling_outward_shift_300s_ticks": 2.168994186965847,
+            "p90_actual_rolling_outward_shift_300s_ticks": 14.45438836467929,
+            "median_actual_price_continuation_300s_ticks": 3.7500000000045475
+          }
+        },
+        "projected_300s": {
+          "trades": 46,
+          "trades_per_active_day": 2.0,
+          "crossed_pct": 100.0,
+          "crossed_within_pct": {
+            "30": 0.0,
+            "60": 0.0,
+            "120": 10.869565217391305,
+            "300": 34.78260869565217,
+            "600": 65.21739130434783,
+            "1800": 100.0
+          },
+          "duration_seconds": {
+            "median": 470.0,
+            "p75": 692.0,
+            "p90": 1226.0,
+            "p95": 1359.5,
+            "maximum": 1792
+          },
+          "net_pnl_usd": {
+            "total": -52.80000000000291,
+            "per_active_day": -2.29565217391317,
+            "mean": -1.147826086956585,
+            "median": -0.1999999999998181,
+            "win_rate_pct": 45.65217391304348,
+            "profit_factor": 0.43649946638205195,
+            "p05": -8.525000000000205,
+            "worst": -12.399999999999636
+          },
+          "risk_usd": {
+            "median_mae": -3.650000000000091,
+            "p10_mae": -11.000000000000227,
+            "p05_mae": -12.625000000000227,
+            "worst_mae": -18.09999999999991,
+            "median_mfe": 0.7999999999999545,
+            "p90_mfe": 2.5499999999992724,
+            "mae_below_minus_2_pct": 69.56521739130434,
+            "mae_below_minus_5_pct": 36.95652173913043
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.8747380043932935,
+            "median_target_outward_drift_ticks_at_exit": 15.890969739598404,
+            "p90_target_outward_drift_ticks_at_exit": 85.2133846786569,
+            "median_actual_rolling_outward_shift_300s_ticks": 2.168994186965847,
+            "p90_actual_rolling_outward_shift_300s_ticks": 14.45438836467929,
+            "median_actual_price_continuation_300s_ticks": 3.7500000000045475
+          }
+        }
+      }
+    },
+    "test": {
+      "0": {
+        "rolling": {
+          "trades": 51,
+          "trades_per_active_day": 2.217391304347826,
+          "crossed_pct": 100.0,
+          "crossed_within_pct": {
+            "30": 1.9607843137254901,
+            "60": 7.8431372549019605,
+            "120": 11.76470588235294,
+            "300": 27.450980392156865,
+            "600": 62.745098039215684,
+            "1800": 98.0392156862745
+          },
+          "duration_seconds": {
+            "median": 548.0,
+            "p75": 810.5,
+            "p90": 1185.0,
+            "p95": 1364.0,
+            "maximum": 1809
+          },
+          "net_pnl_usd": {
+            "total": -36.100000000000364,
+            "per_active_day": -1.5695652173913202,
+            "mean": -0.7078431372549091,
+            "median": 0.0,
+            "win_rate_pct": 49.01960784313725,
+            "profit_factor": 0.501381215469612,
+            "p05": -6.75,
+            "worst": -7.599999999999909
+          },
+          "risk_usd": {
+            "median_mae": -3.400000000000091,
+            "p10_mae": -11.100000000000364,
+            "p05_mae": -11.599999999999909,
+            "worst_mae": -14.800000000000182,
+            "median_mfe": 0.6999999999998181,
+            "p90_mfe": 2.199999999999818,
+            "mae_below_minus_2_pct": 78.43137254901961,
+            "mae_below_minus_5_pct": 35.294117647058826
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.4729991261219766,
+            "median_target_outward_drift_ticks_at_exit": 6.520342570456705,
+            "p90_target_outward_drift_ticks_at_exit": 63.31424302337837,
+            "median_actual_rolling_outward_shift_300s_ticks": 1.6782538358029342,
+            "p90_actual_rolling_outward_shift_300s_ticks": 7.421990705988719,
+            "median_actual_price_continuation_300s_ticks": -4.5000000000027285
+          }
+        },
+        "projected_300s": {
+          "trades": 50,
+          "trades_per_active_day": 2.1739130434782608,
+          "crossed_pct": 100.0,
+          "crossed_within_pct": {
+            "30": 0.0,
+            "60": 4.0,
+            "120": 8.0,
+            "300": 26.0,
+            "600": 74.0,
+            "1800": 100.0
+          },
+          "duration_seconds": {
+            "median": 391.5,
+            "p75": 603.25,
+            "p90": 836.8000000000001,
+            "p95": 974.7999999999995,
+            "maximum": 1429
+          },
+          "net_pnl_usd": {
+            "total": -18.40000000000282,
+            "per_active_day": -0.8000000000001226,
+            "mean": -0.3680000000000564,
+            "median": 0.09999999999990905,
+            "win_rate_pct": 50.0,
+            "profit_factor": 0.6501901140683899,
+            "p05": -4.9400000000001,
+            "worst": -7.700000000000728
+          },
+          "risk_usd": {
+            "median_mae": -3.150000000000091,
+            "p10_mae": -9.360000000000127,
+            "p05_mae": -11.155000000000063,
+            "worst_mae": -11.799999999999727,
+            "median_mfe": 0.40000000000009095,
+            "p90_mfe": 2.2100000000002638,
+            "mae_below_minus_2_pct": 76.0,
+            "mae_below_minus_5_pct": 26.0
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.4402023412840208,
+            "median_target_outward_drift_ticks_at_exit": 12.684465054346674,
+            "p90_target_outward_drift_ticks_at_exit": 43.42438410433354,
+            "median_actual_rolling_outward_shift_300s_ticks": 1.7156230104433234,
+            "p90_actual_rolling_outward_shift_300s_ticks": 7.494402045837888,
+            "median_actual_price_continuation_300s_ticks": -3.2500000000004547
+          }
+        }
+      },
+      "1": {
+        "rolling": {
+          "trades": 51,
+          "trades_per_active_day": 2.217391304347826,
+          "crossed_pct": 100.0,
+          "crossed_within_pct": {
+            "30": 1.9607843137254901,
+            "60": 7.8431372549019605,
+            "120": 11.76470588235294,
+            "300": 27.450980392156865,
+            "600": 62.745098039215684,
+            "1800": 98.0392156862745
+          },
+          "duration_seconds": {
+            "median": 547.0,
+            "p75": 809.5,
+            "p90": 1184.0,
+            "p95": 1363.0,
+            "maximum": 1808
+          },
+          "net_pnl_usd": {
+            "total": -33.49999999999818,
+            "per_active_day": -1.4565217391303558,
+            "mean": -0.6568627450980036,
+            "median": 0.3000000000001819,
+            "win_rate_pct": 50.98039215686274,
+            "profit_factor": 0.5268361581921082,
+            "p05": -6.5,
+            "worst": -7.799999999999727
+          },
+          "risk_usd": {
+            "median_mae": -3.400000000000091,
+            "p10_mae": -10.600000000000364,
+            "p05_mae": -11.599999999999909,
+            "worst_mae": -15.0,
+            "median_mfe": 0.7000000000002728,
+            "p90_mfe": 2.200000000000273,
+            "mae_below_minus_2_pct": 76.47058823529412,
+            "mae_below_minus_5_pct": 35.294117647058826
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.4729991261219766,
+            "median_target_outward_drift_ticks_at_exit": 6.520342570456705,
+            "p90_target_outward_drift_ticks_at_exit": 63.31424302337837,
+            "median_actual_rolling_outward_shift_300s_ticks": 1.6782538358029342,
+            "p90_actual_rolling_outward_shift_300s_ticks": 7.421990705988719,
+            "median_actual_price_continuation_300s_ticks": -4.5000000000027285
+          }
+        },
+        "projected_300s": {
+          "trades": 50,
+          "trades_per_active_day": 2.1739130434782608,
+          "crossed_pct": 100.0,
+          "crossed_within_pct": {
+            "30": 0.0,
+            "60": 4.0,
+            "120": 8.0,
+            "300": 26.0,
+            "600": 74.0,
+            "1800": 100.0
+          },
+          "duration_seconds": {
+            "median": 390.5,
+            "p75": 602.25,
+            "p90": 835.8000000000001,
+            "p95": 973.7999999999995,
+            "maximum": 1428
+          },
+          "net_pnl_usd": {
+            "total": -15.800000000000637,
+            "per_active_day": -0.6869565217391581,
+            "mean": -0.3160000000000127,
+            "median": 0.049999999999954525,
+            "win_rate_pct": 50.0,
+            "profit_factor": 0.6914062499999837,
+            "p05": -4.684999999999877,
+            "worst": -7.200000000000728
+          },
+          "risk_usd": {
+            "median_mae": -3.1000000000001364,
+            "p10_mae": -9.360000000000127,
+            "p05_mae": -10.875000000000114,
+            "worst_mae": -11.799999999999727,
+            "median_mfe": 0.4500000000000455,
+            "p90_mfe": 2.200000000000273,
+            "mae_below_minus_2_pct": 74.0,
+            "mae_below_minus_5_pct": 26.0
+          },
+          "mechanism": {
+            "median_estimated_static_target_pnl_usd": 1.4944567195955187,
+            "median_target_outward_drift_ticks_at_exit": 12.684465054346674,
+            "p90_target_outward_drift_ticks_at_exit": 43.42438410433354,
+            "median_actual_rolling_outward_shift_300s_ticks": 1.7156230104433234,
+            "p90_actual_rolling_outward_shift_300s_ticks": 7.494402045837888,
+            "median_actual_price_continuation_300s_ticks": -3.2500000000004547
+          }
+        }
+      }
+    }
+  },
+  "paired": {
+    "train": {
+      "0": {
+        "pairs": 528,
+        "mechanical_exits_faster_pct": 67.42424242424242,
+        "same_exit_time_pct": 16.666666666666664,
+        "median_duration_delta_mechanical_minus_rolling_seconds": -19.5,
+        "median_pnl_delta_mechanical_minus_rolling_usd": -0.1999999999998181,
+        "mechanical_pnl_better_pct": 27.84090909090909
+      },
+      "1": {
+        "pairs": 528,
+        "mechanical_exits_faster_pct": 67.42424242424242,
+        "same_exit_time_pct": 16.666666666666664,
+        "median_duration_delta_mechanical_minus_rolling_seconds": -19.5,
+        "median_pnl_delta_mechanical_minus_rolling_usd": -0.1999999999998181,
+        "mechanical_pnl_better_pct": 27.84090909090909
+      }
+    },
+    "validation": {
+      "0": {
+        "pairs": 63,
+        "mechanical_exits_faster_pct": 76.19047619047619,
+        "same_exit_time_pct": 17.46031746031746,
+        "median_duration_delta_mechanical_minus_rolling_seconds": -51.0,
+        "median_pnl_delta_mechanical_minus_rolling_usd": -0.09999999999990905,
+        "mechanical_pnl_better_pct": 26.984126984126984
+      },
+      "1": {
+        "pairs": 63,
+        "mechanical_exits_faster_pct": 76.19047619047619,
+        "same_exit_time_pct": 17.46031746031746,
+        "median_duration_delta_mechanical_minus_rolling_seconds": -51.0,
+        "median_pnl_delta_mechanical_minus_rolling_usd": -0.09999999999990905,
+        "mechanical_pnl_better_pct": 26.984126984126984
+      }
+    },
+    "test": {
+      "0": {
+        "pairs": 76,
+        "mechanical_exits_faster_pct": 73.68421052631578,
+        "same_exit_time_pct": 11.842105263157894,
+        "median_duration_delta_mechanical_minus_rolling_seconds": -45.0,
+        "median_pnl_delta_mechanical_minus_rolling_usd": -0.1999999999998181,
+        "mechanical_pnl_better_pct": 34.21052631578947
+      },
+      "1": {
+        "pairs": 76,
+        "mechanical_exits_faster_pct": 73.68421052631578,
+        "same_exit_time_pct": 11.842105263157894,
+        "median_duration_delta_mechanical_minus_rolling_seconds": -45.0,
+        "median_pnl_delta_mechanical_minus_rolling_usd": -0.1999999999998181,
+        "mechanical_pnl_better_pct": 34.21052631578947
+      }
+    }
+  },
+  "plots": [
+    {
+      "month": 202606,
+      "candidate_id": 20260600025,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\trade_01.png"
+    },
+    {
+      "month": 202606,
+      "candidate_id": 20260600003,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\trade_02.png"
+    },
+    {
+      "month": 202606,
+      "candidate_id": 20260600033,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\trade_03.png"
+    },
+    {
+      "month": 202606,
+      "candidate_id": 20260600002,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\trade_04.png"
+    },
+    {
+      "month": 202606,
+      "candidate_id": 20260600016,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\trade_05.png"
+    },
+    {
+      "month": 202607,
+      "candidate_id": 20260700007,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\trade_06.png"
+    },
+    {
+      "month": 202607,
+      "candidate_id": 20260700057,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\trade_07.png"
+    },
+    {
+      "month": 202607,
+      "candidate_id": 20260700005,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\trade_08.png"
+    },
+    {
+      "month": 202607,
+      "candidate_id": 20260700046,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\trade_09.png"
+    },
+    {
+      "month": 202607,
+      "candidate_id": 20260700055,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\trade_10.png"
+    },
+    {
+      "kind": "summary",
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_vwap_reversion_20m\\summary.png"
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "202510": {
+    "candidate_build": {
+      "month": 202510,
+      "candidates": 48679,
+      "counts": {
+        "L50_long": 4760,
+        "L50_short": 4919,
+        "L100_long": 4957,
+        "L100_short": 5195,
+        "L250_long": 6073,
+        "L250_short": 6230,
+        "L500_long": 8226,
+        "L500_short": 8319
+      },
+      "ttl_ns": 500000000,
+      "latencies_ms": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "all_fills_before_cancel_ack": true,
+      "all_entries_nonzero": true
+    },
+    "event_replay": {
+      "records": 128067934,
+      "groups": 114751382,
+      "mixed_instrument_groups": 0,
+      "candidates": 48679,
+      "activated": 48679,
+      "completed_candidates": 48679,
+      "completed_target_rows": 389432,
+      "reset_force_closes": 121,
+      "eof_force_closes": 8,
+      "invalid_bbo_groups": 12530,
+      "max_simultaneous_candidates": 69,
+      "unactivated_candidates": 0,
+      "incomplete_candidates": 0,
+      "implementation_pass": true,
+      "policy_definitions": [
+        "Each fixed exit is submitted at fill_ts + H and receives the first complete valid executable BBO at or after that timestamp.",
+        "If an MBO reset invalidates the book before H, all still-open horizons are force-closed at the first valid post-reset BBO; no earlier horizon is selected retroactively.",
+        "At end of feed, any residual position is force-closed at the last valid BBO for its own instrument and explicitly tagged.",
+        "Long exits use Bid, short exits use Ask, and net PnL includes exactly $5 round-trip GC cost."
+      ]
+    }
+  },
+  "202511": {
+    "candidate_build": {
+      "month": 202511,
+      "candidates": 26276,
+      "counts": {
+        "L50_long": 2623,
+        "L50_short": 2580,
+        "L100_long": 2747,
+        "L100_short": 2806,
+        "L250_long": 3221,
+        "L250_short": 3313,
+        "L500_long": 4475,
+        "L500_short": 4511
+      },
+      "ttl_ns": 500000000,
+      "latencies_ms": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "all_fills_before_cancel_ack": true,
+      "all_entries_nonzero": true
+    },
+    "event_replay": {
+      "records": 76080492,
+      "groups": 69211252,
+      "mixed_instrument_groups": 0,
+      "candidates": 26276,
+      "activated": 26276,
+      "completed_candidates": 26276,
+      "completed_target_rows": 210208,
+      "reset_force_closes": 55,
+      "eof_force_closes": 0,
+      "invalid_bbo_groups": 5783,
+      "max_simultaneous_candidates": 63,
+      "unactivated_candidates": 0,
+      "incomplete_candidates": 0,
+      "implementation_pass": true,
+      "policy_definitions": [
+        "Each fixed exit is submitted at fill_ts + H and receives the first complete valid executable BBO at or after that timestamp.",
+        "If an MBO reset invalidates the book before H, all still-open horizons are force-closed at the first valid post-reset BBO; no earlier horizon is selected retroactively.",
+        "At end of feed, any residual position is force-closed at the last valid BBO for its own instrument and explicitly tagged.",
+        "Long exits use Bid, short exits use Ask, and net PnL includes exactly $5 round-trip GC cost."
+      ]
+    }
+  },
+  "202512": {
+    "candidate_build": {
+      "month": 202512,
+      "candidates": 31707,
+      "counts": {
+        "L50_long": 3040,
+        "L50_short": 3227,
+        "L100_long": 3216,
+        "L100_short": 3360,
+        "L250_long": 4011,
+        "L250_short": 3975,
+        "L500_long": 5503,
+        "L500_short": 5375
+      },
+      "ttl_ns": 500000000,
+      "latencies_ms": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "all_fills_before_cancel_ack": true,
+      "all_entries_nonzero": true
+    },
+    "event_replay": {
+      "records": 91578094,
+      "groups": 83633325,
+      "mixed_instrument_groups": 0,
+      "candidates": 31707,
+      "activated": 31707,
+      "completed_candidates": 31707,
+      "completed_target_rows": 253656,
+      "reset_force_closes": 68,
+      "eof_force_closes": 1,
+      "invalid_bbo_groups": 9588,
+      "max_simultaneous_candidates": 67,
+      "unactivated_candidates": 0,
+      "incomplete_candidates": 0,
+      "implementation_pass": true,
+      "policy_definitions": [
+        "Each fixed exit is submitted at fill_ts + H and receives the first complete valid executable BBO at or after that timestamp.",
+        "If an MBO reset invalidates the book before H, all still-open horizons are force-closed at the first valid post-reset BBO; no earlier horizon is selected retroactively.",
+        "At end of feed, any residual position is force-closed at the last valid BBO for its own instrument and explicitly tagged.",
+        "Long exits use Bid, short exits use Ask, and net PnL includes exactly $5 round-trip GC cost."
+      ]
+    }
+  },
+  "202601": {
+    "candidate_build": {
+      "month": 202601,
+      "candidates": 30001,
+      "counts": {
+        "L50_long": 2935,
+        "L50_short": 3019,
+        "L100_long": 3088,
+        "L100_short": 3175,
+        "L250_long": 3778,
+        "L250_short": 3801,
+        "L500_long": 5120,
+        "L500_short": 5085
+      },
+      "ttl_ns": 500000000,
+      "latencies_ms": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "all_fills_before_cancel_ack": true,
+      "all_entries_nonzero": true
+    },
+    "event_replay": {
+      "records": 119050652,
+      "groups": 110091105,
+      "mixed_instrument_groups": 0,
+      "candidates": 30001,
+      "activated": 30001,
+      "completed_candidates": 30001,
+      "completed_target_rows": 240008,
+      "reset_force_closes": 110,
+      "eof_force_closes": 8,
+      "invalid_bbo_groups": 31526,
+      "max_simultaneous_candidates": 71,
+      "unactivated_candidates": 0,
+      "incomplete_candidates": 0,
+      "implementation_pass": true,
+      "policy_definitions": [
+        "Each fixed exit is submitted at fill_ts + H and receives the first complete valid executable BBO at or after that timestamp.",
+        "If an MBO reset invalidates the book before H, all still-open horizons are force-closed at the first valid post-reset BBO; no earlier horizon is selected retroactively.",
+        "At end of feed, any residual position is force-closed at the last valid BBO for its own instrument and explicitly tagged.",
+        "Long exits use Bid, short exits use Ask, and net PnL includes exactly $5 round-trip GC cost."
+      ]
+    }
+  },
+  "202602": {
+    "candidate_build": {
+      "month": 202602,
+      "candidates": 9210,
+      "counts": {
+        "L50_long": 932,
+        "L50_short": 927,
+        "L100_long": 979,
+        "L100_short": 908,
+        "L250_long": 1176,
+        "L250_short": 1131,
+        "L500_long": 1604,
+        "L500_short": 1553
+      },
+      "ttl_ns": 500000000,
+      "latencies_ms": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "all_fills_before_cancel_ack": true,
+      "all_entries_nonzero": true
+    },
+    "event_replay": {
+      "records": 100493939,
+      "groups": 95037142,
+      "mixed_instrument_groups": 0,
+      "candidates": 9210,
+      "activated": 9210,
+      "completed_candidates": 9210,
+      "completed_target_rows": 73680,
+      "reset_force_closes": 20,
+      "eof_force_closes": 18,
+      "invalid_bbo_groups": 51183,
+      "max_simultaneous_candidates": 41,
+      "unactivated_candidates": 0,
+      "incomplete_candidates": 0,
+      "implementation_pass": true,
+      "policy_definitions": [
+        "Each fixed exit is submitted at fill_ts + H and receives the first complete valid executable BBO at or after that timestamp.",
+        "If an MBO reset invalidates the book before H, all still-open horizons are force-closed at the first valid post-reset BBO; no earlier horizon is selected retroactively.",
+        "At end of feed, any residual position is force-closed at the last valid BBO for its own instrument and explicitly tagged.",
+        "Long exits use Bid, short exits use Ask, and net PnL includes exactly $5 round-trip GC cost."
+      ]
+    }
+  },
+  "202603": {
+    "candidate_build": {
+      "month": 202603,
+      "candidates": 19328,
+      "counts": {
+        "L50_long": 1892,
+        "L50_short": 1966,
+        "L100_long": 2041,
+        "L100_short": 2058,
+        "L250_long": 2396,
+        "L250_short": 2427,
+        "L500_long": 3295,
+        "L500_short": 3253
+      },
+      "ttl_ns": 500000000,
+      "latencies_ms": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "all_fills_before_cancel_ack": true,
+      "all_entries_nonzero": true
+    },
+    "event_replay": {
+      "records": 132645396,
+      "groups": 125732045,
+      "mixed_instrument_groups": 0,
+      "candidates": 19328,
+      "activated": 19328,
+      "completed_candidates": 19328,
+      "completed_target_rows": 154624,
+      "reset_force_closes": 17,
+      "eof_force_closes": 2,
+      "invalid_bbo_groups": 1241387,
+      "max_simultaneous_candidates": 38,
+      "unactivated_candidates": 0,
+      "incomplete_candidates": 0,
+      "implementation_pass": true,
+      "policy_definitions": [
+        "Each fixed exit is submitted at fill_ts + H and receives the first complete valid executable BBO at or after that timestamp.",
+        "If an MBO reset invalidates the book before H, all still-open horizons are force-closed at the first valid post-reset BBO; no earlier horizon is selected retroactively.",
+        "At end of feed, any residual position is force-closed at the last valid BBO for its own instrument and explicitly tagged.",
+        "Long exits use Bid, short exits use Ask, and net PnL includes exactly $5 round-trip GC cost."
+      ]
+    }
+  },
+  "202604": {
+    "candidate_build": {
+      "month": 202604,
+      "candidates": 18398,
+      "counts": {
+        "L50_long": 1769,
+        "L50_short": 1842,
+        "L100_long": 1883,
+        "L100_short": 1931,
+        "L250_long": 2316,
+        "L250_short": 2343,
+        "L500_long": 3143,
+        "L500_short": 3171
+      },
+      "ttl_ns": 500000000,
+      "latencies_ms": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "all_fills_before_cancel_ack": true,
+      "all_entries_nonzero": true
+    },
+    "event_replay": {
+      "records": 84086401,
+      "groups": 78809464,
+      "mixed_instrument_groups": 0,
+      "candidates": 18398,
+      "activated": 18398,
+      "completed_candidates": 18398,
+      "completed_target_rows": 147184,
+      "reset_force_closes": 57,
+      "eof_force_closes": 4,
+      "invalid_bbo_groups": 1694016,
+      "max_simultaneous_candidates": 39,
+      "unactivated_candidates": 0,
+      "incomplete_candidates": 0,
+      "implementation_pass": true,
+      "policy_definitions": [
+        "Each fixed exit is submitted at fill_ts + H and receives the first complete valid executable BBO at or after that timestamp.",
+        "If an MBO reset invalidates the book before H, all still-open horizons are force-closed at the first valid post-reset BBO; no earlier horizon is selected retroactively.",
+        "At end of feed, any residual position is force-closed at the last valid BBO for its own instrument and explicitly tagged.",
+        "Long exits use Bid, short exits use Ask, and net PnL includes exactly $5 round-trip GC cost."
+      ]
+    }
+  },
+  "202605": {
+    "candidate_build": {
+      "month": 202605,
+      "candidates": 17637,
+      "counts": {
+        "L50_long": 1729,
+        "L50_short": 1701,
+        "L100_long": 1870,
+        "L100_short": 1805,
+        "L250_long": 2206,
+        "L250_short": 2272,
+        "L500_long": 3037,
+        "L500_short": 3017
+      },
+      "ttl_ns": 500000000,
+      "latencies_ms": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "all_fills_before_cancel_ack": true,
+      "all_entries_nonzero": true
+    },
+    "event_replay": {
+      "records": 69494299,
+      "groups": 65306120,
+      "mixed_instrument_groups": 0,
+      "candidates": 17637,
+      "activated": 17637,
+      "completed_candidates": 17637,
+      "completed_target_rows": 141096,
+      "reset_force_closes": 25,
+      "eof_force_closes": 4,
+      "invalid_bbo_groups": 1044066,
+      "max_simultaneous_candidates": 44,
+      "unactivated_candidates": 0,
+      "incomplete_candidates": 0,
+      "implementation_pass": true,
+      "policy_definitions": [
+        "Each fixed exit is submitted at fill_ts + H and receives the first complete valid executable BBO at or after that timestamp.",
+        "If an MBO reset invalidates the book before H, all still-open horizons are force-closed at the first valid post-reset BBO; no earlier horizon is selected retroactively.",
+        "At end of feed, any residual position is force-closed at the last valid BBO for its own instrument and explicitly tagged.",
+        "Long exits use Bid, short exits use Ask, and net PnL includes exactly $5 round-trip GC cost."
+      ]
+    }
+  },
+  "202606": {
+    "candidate_build": {
+      "month": 202606,
+      "candidates": 21468,
+      "counts": {
+        "L50_long": 2125,
+        "L50_short": 2163,
+        "L100_long": 2197,
+        "L100_short": 2257,
+        "L250_long": 2761,
+        "L250_short": 2681,
+        "L500_long": 3667,
+        "L500_short": 3617
+      },
+      "ttl_ns": 500000000,
+      "latencies_ms": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "all_fills_before_cancel_ack": true,
+      "all_entries_nonzero": true
+    },
+    "event_replay": {
+      "records": 111740473,
+      "groups": 106413874,
+      "mixed_instrument_groups": 0,
+      "candidates": 21468,
+      "activated": 21468,
+      "completed_candidates": 21468,
+      "completed_target_rows": 171744,
+      "reset_force_closes": 47,
+      "eof_force_closes": 8,
+      "invalid_bbo_groups": 1598267,
+      "max_simultaneous_candidates": 44,
+      "unactivated_candidates": 0,
+      "incomplete_candidates": 0,
+      "implementation_pass": true,
+      "policy_definitions": [
+        "Each fixed exit is submitted at fill_ts + H and receives the first complete valid executable BBO at or after that timestamp.",
+        "If an MBO reset invalidates the book before H, all still-open horizons are force-closed at the first valid post-reset BBO; no earlier horizon is selected retroactively.",
+        "At end of feed, any residual position is force-closed at the last valid BBO for its own instrument and explicitly tagged.",
+        "Long exits use Bid, short exits use Ask, and net PnL includes exactly $5 round-trip GC cost."
+      ]
+    }
+  },
+  "202607": {
+    "candidate_build": {
+      "month": 202607,
+      "candidates": 16686,
+      "counts": {
+        "L50_long": 1742,
+        "L50_short": 1687,
+        "L100_long": 1775,
+        "L100_short": 1755,
+        "L250_long": 2109,
+        "L250_short": 2019,
+        "L500_long": 2833,
+        "L500_short": 2766
+      },
+      "ttl_ns": 500000000,
+      "latencies_ms": [
+        50,
+        100,
+        250,
+        500
+      ],
+      "all_fills_before_cancel_ack": true,
+      "all_entries_nonzero": true
+    },
+    "event_replay": {
+      "records": 86607607,
+      "groups": 82692930,
+      "mixed_instrument_groups": 0,
+      "candidates": 16686,
+      "activated": 16686,
+      "completed_candidates": 16686,
+      "completed_target_rows": 133488,
+      "reset_force_closes": 25,
+      "eof_force_closes": 0,
+      "invalid_bbo_groups": 1008301,
+      "max_simultaneous_candidates": 51,
+      "unactivated_candidates": 0,
+      "incomplete_candidates": 0,
+      "implementation_pass": true,
+      "policy_definitions": [
+        "Each fixed exit is submitted at fill_ts + H and receives the first complete valid executable BBO at or after that timestamp.",
+        "If an MBO reset invalidates the book before H, all still-open horizons are force-closed at the first valid post-reset BBO; no earlier horizon is selected retroactively.",
+        "At end of feed, any residual position is force-closed at the last valid BBO for its own instrument and explicitly tagged.",
+        "Long exits use Bid, short exits use Ask, and net PnL includes exactly $5 round-trip GC cost."
+      ]
+    }
+  }
+}

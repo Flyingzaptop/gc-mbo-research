@@ -1,0 +1,29 @@
+{
+  "train": {
+    "trades": 31,
+    "total_pnl_usd": 112.39999999999964,
+    "mean_pnl_usd": 3.6258064516128914,
+    "win_rate": 0.5806451612903226,
+    "profit_factor": 1.4546925566343056,
+    "worst_trade": -44.29999999999927,
+    "best_trade": 52.600000000000364
+  },
+  "validation": {
+    "trades": 3,
+    "total_pnl_usd": 62.600000000000364,
+    "mean_pnl_usd": 20.866666666666788,
+    "win_rate": 0.6666666666666666,
+    "profit_factor": 79.24999999998266,
+    "worst_trade": -0.8000000000001819,
+    "best_trade": 47.80000000000018
+  },
+  "test": {
+    "trades": 3,
+    "total_pnl_usd": 9.400000000000091,
+    "mean_pnl_usd": 3.1333333333333635,
+    "win_rate": 0.6666666666666666,
+    "profit_factor": 4.032258064516247,
+    "worst_trade": -3.099999999999909,
+    "best_trade": 10.400000000000546
+  }
+}

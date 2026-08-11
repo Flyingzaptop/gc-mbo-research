@@ -1,0 +1,453 @@
+{
+  "protocol": {
+    "window_seconds": 900,
+    "projected_horizon_seconds": 225,
+    "projection": "flat-current-Mid with recent-60s mean volume rate",
+    "event": {
+      "line": "projected_vwap_15m - rolling_vwap_15m",
+      "activation_ticks": 1.0,
+      "confirmation_seconds": 5,
+      "end": "next zero crossing"
+    },
+    "warning": "No trading simulation; event peak/end are offline factual diagnostics."
+  },
+  "monthly": [
+    {
+      "month": 202510,
+      "split": "train",
+      "mechanical_episodes": 5726,
+      "price_crossing_episodes": 16735,
+      "active_days": 26
+    },
+    {
+      "month": 202511,
+      "split": "train",
+      "mechanical_episodes": 5080,
+      "price_crossing_episodes": 14409,
+      "active_days": 26
+    },
+    {
+      "month": 202512,
+      "split": "train",
+      "mechanical_episodes": 5344,
+      "price_crossing_episodes": 15063,
+      "active_days": 27
+    },
+    {
+      "month": 202601,
+      "split": "train",
+      "mechanical_episodes": 5789,
+      "price_crossing_episodes": 15872,
+      "active_days": 26
+    },
+    {
+      "month": 202602,
+      "split": "train",
+      "mechanical_episodes": 6112,
+      "price_crossing_episodes": 15031,
+      "active_days": 24
+    },
+    {
+      "month": 202603,
+      "split": "train",
+      "mechanical_episodes": 6778,
+      "price_crossing_episodes": 17440,
+      "active_days": 26
+    },
+    {
+      "month": 202604,
+      "split": "train",
+      "mechanical_episodes": 6005,
+      "price_crossing_episodes": 15870,
+      "active_days": 22
+    },
+    {
+      "month": 202605,
+      "split": "train",
+      "mechanical_episodes": 5745,
+      "price_crossing_episodes": 14327,
+      "active_days": 23
+    },
+    {
+      "month": 202606,
+      "split": "validation",
+      "mechanical_episodes": 5700,
+      "price_crossing_episodes": 15664,
+      "active_days": 23
+    },
+    {
+      "month": 202607,
+      "split": "test",
+      "mechanical_episodes": 5746,
+      "price_crossing_episodes": 14627,
+      "active_days": 23
+    }
+  ],
+  "events": {
+    "train": {
+      "episodes": 46579,
+      "active_days": 200,
+      "episodes_per_active_day": 232.895,
+      "duration_seconds": {
+        "median": 85.0,
+        "p75": 339.0,
+        "p90": 869.2000000000044
+      },
+      "peak_divergence_ticks": {
+        "median": 6.234764099121094,
+        "p75": 15.9569091796875,
+        "p90": 33.327144622802734
+      },
+      "price_gap_peak_ticks": {
+        "median": 26.494897842407227,
+        "p75": 46.9951286315918,
+        "p90": 79.38806915283203
+      },
+      "near_session_at_price_peak_pct": {
+        "5": 2.346551020846304,
+        "10": 4.826209235921768,
+        "20": 9.819875909744734
+      },
+      "near_session_at_confirm_pct": {
+        "5": 2.8832735782219454,
+        "10": 5.751518924837374,
+        "20": 11.007106206659653
+      },
+      "session_crossed_inside_event_pct": 9.008351402992766,
+      "session_topology_at_confirm": {
+        "between_price_and_rolling": {
+          "episodes": 2138,
+          "share_pct": 4.590051310676485
+        },
+        "beyond_price": {
+          "episodes": 22897,
+          "share_pct": 49.15734558492024
+        },
+        "beyond_rolling": {
+          "episodes": 21544,
+          "share_pct": 46.25260310440327
+        }
+      },
+      "causal_session_topology_225s": {
+        "between_price_and_rolling": {
+          "episodes": 2138,
+          "share_pct": 4.590051310676485,
+          "oriented_225s_return_median_ticks": 0.0,
+          "oriented_225s_return_positive_pct": 49.67228464419476
+        },
+        "beyond_price": {
+          "episodes": 22897,
+          "share_pct": 49.15734558492024,
+          "oriented_225s_return_median_ticks": -0.5,
+          "oriented_225s_return_positive_pct": 48.662961179920345
+        },
+        "beyond_rolling": {
+          "episodes": 21544,
+          "share_pct": 46.25260310440327,
+          "oriented_225s_return_median_ticks": -1.0,
+          "oriented_225s_return_positive_pct": 48.2631946059056
+        }
+      },
+      "factual_mid_return_in_mechanical_direction": {
+        "60": {
+          "rows": 46558,
+          "mean_ticks": -0.3067142069339752,
+          "median_ticks": -0.5,
+          "positive_pct": 47.75333992009966
+        },
+        "120": {
+          "rows": 46539,
+          "mean_ticks": -0.31891530752182007,
+          "median_ticks": -0.5,
+          "positive_pct": 48.21547519284901
+        },
+        "225": {
+          "rows": 46490,
+          "mean_ticks": -0.44901055097579956,
+          "median_ticks": -0.5,
+          "positive_pct": 48.524413852441384
+        }
+      }
+    },
+    "validation": {
+      "episodes": 5700,
+      "active_days": 23,
+      "episodes_per_active_day": 247.82608695652175,
+      "duration_seconds": {
+        "median": 99.0,
+        "p75": 376.0,
+        "p90": 900.0
+      },
+      "peak_divergence_ticks": {
+        "median": 6.336591720581055,
+        "p75": 15.565349578857422,
+        "p90": 30.34334373474121
+      },
+      "price_gap_peak_ticks": {
+        "median": 25.403484344482422,
+        "p75": 43.1346321105957,
+        "p90": 69.15304565429688
+      },
+      "near_session_at_price_peak_pct": {
+        "5": 2.8947368421052633,
+        "10": 5.912280701754386,
+        "20": 11.631578947368421
+      },
+      "near_session_at_confirm_pct": {
+        "5": 3.43859649122807,
+        "10": 7.000000000000001,
+        "20": 12.964912280701753
+      },
+      "session_crossed_inside_event_pct": 9.87719298245614,
+      "session_topology_at_confirm": {
+        "between_price_and_rolling": {
+          "episodes": 250,
+          "share_pct": 4.385964912280702
+        },
+        "beyond_price": {
+          "episodes": 2821,
+          "share_pct": 49.49122807017544
+        },
+        "beyond_rolling": {
+          "episodes": 2629,
+          "share_pct": 46.12280701754386
+        }
+      },
+      "causal_session_topology_225s": {
+        "between_price_and_rolling": {
+          "episodes": 250,
+          "share_pct": 4.385964912280702,
+          "oriented_225s_return_median_ticks": -0.5,
+          "oriented_225s_return_positive_pct": 48.8
+        },
+        "beyond_price": {
+          "episodes": 2821,
+          "share_pct": 49.49122807017544,
+          "oriented_225s_return_median_ticks": -1.0,
+          "oriented_225s_return_positive_pct": 48.63329783457579
+        },
+        "beyond_rolling": {
+          "episodes": 2629,
+          "share_pct": 46.12280701754386,
+          "oriented_225s_return_median_ticks": -0.5,
+          "oriented_225s_return_positive_pct": 48.7062404870624
+        }
+      },
+      "factual_mid_return_in_mechanical_direction": {
+        "60": {
+          "rows": 5700,
+          "mean_ticks": -0.12201754748821259,
+          "median_ticks": 0.0,
+          "positive_pct": 48.59649122807018
+        },
+        "120": {
+          "rows": 5698,
+          "mean_ticks": 0.056862056255340576,
+          "median_ticks": -0.5,
+          "positive_pct": 48.57844857844858
+        },
+        "225": {
+          "rows": 5695,
+          "mean_ticks": -0.08340650051832199,
+          "median_ticks": -0.5,
+          "positive_pct": 48.674275680421424
+        }
+      }
+    },
+    "test": {
+      "episodes": 5746,
+      "active_days": 23,
+      "episodes_per_active_day": 249.82608695652175,
+      "duration_seconds": {
+        "median": 103.0,
+        "p75": 366.0,
+        "p90": 883.5
+      },
+      "peak_divergence_ticks": {
+        "median": 5.46622371673584,
+        "p75": 13.268010139465332,
+        "p90": 25.660369873046875
+      },
+      "price_gap_peak_ticks": {
+        "median": 21.311492919921875,
+        "p75": 35.68967056274414,
+        "p90": 55.66206359863281
+      },
+      "near_session_at_price_peak_pct": {
+        "5": 2.6801253045596938,
+        "10": 5.377654020187957,
+        "20": 10.790114862513052
+      },
+      "near_session_at_confirm_pct": {
+        "5": 3.2544378698224854,
+        "10": 6.317438217890707,
+        "20": 12.408632091890011
+      },
+      "session_crossed_inside_event_pct": 8.66689871214758,
+      "session_topology_at_confirm": {
+        "between_price_and_rolling": {
+          "episodes": 234,
+          "share_pct": 4.072398190045249
+        },
+        "beyond_price": {
+          "episodes": 2877,
+          "share_pct": 50.06961364427428
+        },
+        "beyond_rolling": {
+          "episodes": 2635,
+          "share_pct": 45.857988165680474
+        }
+      },
+      "causal_session_topology_225s": {
+        "between_price_and_rolling": {
+          "episodes": 234,
+          "share_pct": 4.072398190045249,
+          "oriented_225s_return_median_ticks": -2.0,
+          "oriented_225s_return_positive_pct": 45.72649572649573
+        },
+        "beyond_price": {
+          "episodes": 2877,
+          "share_pct": 50.06961364427428,
+          "oriented_225s_return_median_ticks": -0.5,
+          "oriented_225s_return_positive_pct": 49.18089926803764
+        },
+        "beyond_rolling": {
+          "episodes": 2635,
+          "share_pct": 45.857988165680474,
+          "oriented_225s_return_median_ticks": -1.0,
+          "oriented_225s_return_positive_pct": 47.244393766628654
+        }
+      },
+      "factual_mid_return_in_mechanical_direction": {
+        "60": {
+          "rows": 5743,
+          "mean_ticks": -0.3137732744216919,
+          "median_ticks": -0.5,
+          "positive_pct": 47.50130593766324
+        },
+        "120": {
+          "rows": 5741,
+          "mean_ticks": -0.36578992009162903,
+          "median_ticks": -0.5,
+          "positive_pct": 48.179759623758926
+        },
+        "225": {
+          "rows": 5734,
+          "mean_ticks": -0.4379141926765442,
+          "median_ticks": -0.5,
+          "positive_pct": 48.15137774677363
+        }
+      }
+    }
+  },
+  "price_crossings": {
+    "train": {
+      "episodes": 124747,
+      "active_days": 200,
+      "per_active_day": 623.735
+    },
+    "validation": {
+      "episodes": 15664,
+      "active_days": 23,
+      "per_active_day": 681.0434782608696
+    },
+    "test": {
+      "episodes": 14627,
+      "active_days": 23,
+      "per_active_day": 635.9565217391304
+    }
+  },
+  "projection": {
+    "train": {
+      "rows": 13579314,
+      "baseline_mae_ticks": 14.518813293664572,
+      "projection_mae_ticks": 6.69987125556677,
+      "mae_improvement_pct": 53.85386449944689,
+      "correlation": 0.8446096648847453,
+      "sign_accuracy_pct_when_actual_ge_1_tick": 90.20318347758256,
+      "sign_rows": 12689959
+    },
+    "validation": {
+      "rows": 1757065,
+      "baseline_mae_ticks": 12.86428146432235,
+      "projection_mae_ticks": 5.994628608167127,
+      "mae_improvement_pct": 53.400983764289045,
+      "correlation": 0.8309566458855321,
+      "sign_accuracy_pct_when_actual_ge_1_tick": 89.99809264620659,
+      "sign_rows": 1641017
+    },
+    "test": {
+      "rows": 1757009,
+      "baseline_mae_ticks": 10.313183891071683,
+      "projection_mae_ticks": 5.097873103093974,
+      "mae_improvement_pct": 50.56935707791171,
+      "correlation": 0.7414413634705047,
+      "sign_accuracy_pct_when_actual_ge_1_tick": 90.29914304261803,
+      "sign_rows": 1609765
+    }
+  },
+  "plots": [
+    {
+      "kind": "episode",
+      "episode_local_index": 4739,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\episode_01.png"
+    },
+    {
+      "kind": "episode",
+      "episode_local_index": 153,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\episode_02.png"
+    },
+    {
+      "kind": "episode",
+      "episode_local_index": 1009,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\episode_03.png"
+    },
+    {
+      "kind": "episode",
+      "episode_local_index": 2293,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\episode_04.png"
+    },
+    {
+      "kind": "episode",
+      "episode_local_index": 3915,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\episode_05.png"
+    },
+    {
+      "kind": "episode",
+      "episode_local_index": 271,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\episode_06.png"
+    },
+    {
+      "kind": "episode",
+      "episode_local_index": 3901,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\episode_07.png"
+    },
+    {
+      "kind": "episode",
+      "episode_local_index": 2412,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\episode_08.png"
+    },
+    {
+      "kind": "episode",
+      "episode_local_index": 23,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\episode_09.png"
+    },
+    {
+      "kind": "episode",
+      "episode_local_index": 1879,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\episode_10.png"
+    },
+    {
+      "kind": "event_map",
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\june_event_map.png"
+    },
+    {
+      "kind": "session_distance",
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\june_session_distance.png"
+    },
+    {
+      "kind": "projection_validation",
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\mechanical_divergence_15m\\june_projection_validation.png"
+    }
+  ]
+}

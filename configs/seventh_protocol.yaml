@@ -1,0 +1,19 @@
+name: seventh_true_l3_positive_tail
+development_months: [202606, 202607]
+question: Does true order-lifecycle L3 improve rare positive-tail selection over B2 at 1% episode coverage?
+frozen_economics:
+  master_episode_distance_ticks: 2
+  candidate_stream_ms: [25, 100]
+  decision_latency_ms: 50
+  executable_distance_ticks: 8
+  max_spread_ticks: 2
+  target_ticks: 8
+  stop_ticks: 4
+  timeout_seconds: 30
+  quantity_oz: 1
+  commission_usd_per_million_per_side: 25
+target: "NetPnL > 0.02 USD on executed candidates"
+blocks: [B2, B3_L3]
+primary_coverage_pct: 1
+audit_stop_rule: Any lifecycle or reconstructed-depth invariant failure stops before modeling.
+

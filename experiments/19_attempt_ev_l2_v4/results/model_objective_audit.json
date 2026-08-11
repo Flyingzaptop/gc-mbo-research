@@ -1,0 +1,34 @@
+{
+  "pass": true,
+  "models": [
+    {
+      "latency_ms": 50,
+      "direct_engine": "xgboost_gpu_quantile_dmatrix",
+      "direct_objective": "reg:squarederror",
+      "conditional_objective": "regression",
+      "fill_objective": "binary sigmoid:1"
+    },
+    {
+      "latency_ms": 100,
+      "direct_engine": "xgboost_gpu_quantile_dmatrix",
+      "direct_objective": "reg:squarederror",
+      "conditional_objective": "regression",
+      "fill_objective": "binary sigmoid:1"
+    },
+    {
+      "latency_ms": 250,
+      "direct_engine": "xgboost_gpu_quantile_dmatrix",
+      "direct_objective": "reg:squarederror",
+      "conditional_objective": "regression",
+      "fill_objective": "binary sigmoid:1"
+    },
+    {
+      "latency_ms": 500,
+      "direct_engine": "xgboost_gpu_quantile_dmatrix",
+      "direct_objective": "reg:squarederror",
+      "conditional_objective": "regression",
+      "fill_objective": "binary sigmoid:1"
+    }
+  ],
+  "interpretation": "reg:squarederror and LightGBM regression_l2 both minimize squared-error L2 loss."
+}

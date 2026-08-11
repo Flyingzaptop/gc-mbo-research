@@ -1,0 +1,54 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*
+
+# Licensed/raw/derived market data
+data/
+artifacts/features/
+artifacts/models/
+artifacts/reports/credential_scan.json
+*.dbn
+*.dbn.zst
+*.zst
+*.parquet
+*.feather
+*.arrow
+*.npy
+*.npz
+*.f32
+*.bin
+
+# Model binaries and large run products
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.zip
+*.7z
+*.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Rust
+target/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

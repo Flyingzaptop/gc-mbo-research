@@ -1,0 +1,86 @@
+{
+  "trap_events": {
+    "train": 5970,
+    "june": 287,
+    "july": 188
+  },
+  "frozen_ml": {
+    "summary": [
+      {
+        "split": "june",
+        "ttl_s": 0.5,
+        "lower": -0.04679734808582512,
+        "upper": 0.07166481806933521,
+        "trades": 106,
+        "net_ev_usd": 282.35849056603774,
+        "net_sum_usd": 29930.0,
+        "positive_day_rate": 0.6666666666666666,
+        "max_drawdown_usd": -11585.0,
+        "top5_day_profit_share": 1.034580688272636,
+        "monthly_net_ci_low": 2179.0000000000005,
+        "monthly_net_ci_high": 61076.624999999905,
+        "gross_sum_usd": 30460.0,
+        "win_rate": 0.6226415094339622,
+        "mean_grid_mfe_usd": 931.3207547169811,
+        "mean_grid_mae_usd": -696.4150943396227
+      },
+      {
+        "split": "june",
+        "ttl_s": 1.0,
+        "lower": -0.04679734808582512,
+        "upper": 0.07166481806933521,
+        "trades": 143,
+        "net_ev_usd": 223.46153846153845,
+        "net_sum_usd": 31955.0,
+        "positive_day_rate": 0.6190476190476191,
+        "max_drawdown_usd": -11990.0,
+        "top5_day_profit_share": 1.0869973400093882,
+        "monthly_net_ci_low": 129.37500000000023,
+        "monthly_net_ci_high": 67190.62499999999,
+        "gross_sum_usd": 32670.0,
+        "win_rate": 0.5944055944055944,
+        "mean_grid_mfe_usd": 825.9440559440559,
+        "mean_grid_mae_usd": -668.951048951049
+      },
+      {
+        "split": "july",
+        "ttl_s": 0.5,
+        "lower": -0.04679734808582512,
+        "upper": 0.07166481806933521,
+        "trades": 70,
+        "net_ev_usd": 82.42857142857143,
+        "net_sum_usd": 5770.0,
+        "positive_day_rate": 0.5,
+        "max_drawdown_usd": -8865.0,
+        "top5_day_profit_share": 2.936741767764298,
+        "monthly_net_ci_low": -13935.375,
+        "monthly_net_ci_high": 26730.374999999993,
+        "gross_sum_usd": 6120.0,
+        "win_rate": 0.4714285714285714,
+        "mean_grid_mfe_usd": 637.1428571428571,
+        "mean_grid_mae_usd": -579.0
+      },
+      {
+        "split": "july",
+        "ttl_s": 1.0,
+        "lower": -0.04679734808582512,
+        "upper": 0.07166481806933521,
+        "trades": 105,
+        "net_ev_usd": -35.0,
+        "net_sum_usd": -3675.0,
+        "positive_day_rate": 0.42857142857142855,
+        "max_drawdown_usd": -17070.0,
+        "top5_day_profit_share": NaN,
+        "monthly_net_ci_low": -29471.0,
+        "monthly_net_ci_high": 22020.624999999993,
+        "gross_sum_usd": -3150.0,
+        "win_rate": 0.4666666666666667,
+        "mean_grid_mfe_usd": 536.0952380952381,
+        "mean_grid_mae_usd": -596.6666666666666
+      }
+    ],
+    "feature_count": 85,
+    "mfe_mae_note": "MFE/MAE are conservative diagnostics on the 14 post-fill observation grid, not continuous-event extrema."
+  },
+  "untouched_shadow": "BLOCKED: local data ends 2026-07-30; August/September MBO not present."
+}

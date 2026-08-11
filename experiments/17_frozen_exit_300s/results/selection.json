@@ -1,0 +1,17 @@
+{
+  "selected_policy": "fixed_60s",
+  "selection_months": [
+    202601,
+    202602,
+    202603,
+    202604,
+    202605
+  ],
+  "selection_latency_ms": 50,
+  "selection_rule": "max median_month_net + worst_month_net; total net tie-break",
+  "development_months": [
+    202606,
+    202607
+  ],
+  "untouched_test": null
+}

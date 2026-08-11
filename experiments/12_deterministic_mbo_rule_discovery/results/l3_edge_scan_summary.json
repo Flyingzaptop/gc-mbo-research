@@ -1,0 +1,18 @@
+{
+  "rows": 51794,
+  "features_scanned": 66,
+  "barrier_outcomes": [
+    "barrier_net_t10_s10",
+    "barrier_net_t20_s10",
+    "barrier_net_t20_s20",
+    "barrier_net_t30_s15",
+    "barrier_net_t30_s30",
+    "barrier_net_t50_s20",
+    "barrier_net_t50_s30",
+    "barrier_net_t100_s30",
+    "barrier_net_t100_s50"
+  ],
+  "hypotheses_tested": 21573,
+  "robust_rules": 0,
+  "warning": "The scan is hypothesis generation; only June validation may confirm a frozen rule."
+}

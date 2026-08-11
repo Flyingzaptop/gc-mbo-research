@@ -1,0 +1,362 @@
+[
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202601,
+    "latency_ms": 50,
+    "train_months": [
+      202510,
+      202511,
+      202512
+    ],
+    "fill_training_rows": 630754,
+    "pnl_training_rows": 166162
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202602,
+    "latency_ms": 50,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601
+    ],
+    "fill_training_rows": 822078,
+    "pnl_training_rows": 212934
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202603,
+    "latency_ms": 50,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602
+    ],
+    "fill_training_rows": 944140,
+    "pnl_training_rows": 227425
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202604,
+    "latency_ms": 50,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603
+    ],
+    "fill_training_rows": 1127498,
+    "pnl_training_rows": 257948
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202605,
+    "latency_ms": 50,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604
+    ],
+    "fill_training_rows": 1333878,
+    "pnl_training_rows": 286346
+  },
+  {
+    "scheme": "frozen",
+    "eval_months": [
+      202606,
+      202607
+    ],
+    "latency_ms": 50,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604,
+      202605
+    ],
+    "fill_training_rows": 1531892,
+    "pnl_training_rows": 313198
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202601,
+    "latency_ms": 100,
+    "train_months": [
+      202510,
+      202511,
+      202512
+    ],
+    "fill_training_rows": 630754,
+    "pnl_training_rows": 175138
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202602,
+    "latency_ms": 100,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601
+    ],
+    "fill_training_rows": 822078,
+    "pnl_training_rows": 224398
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202603,
+    "latency_ms": 100,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602
+    ],
+    "fill_training_rows": 944140,
+    "pnl_training_rows": 239107
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202604,
+    "latency_ms": 100,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603
+    ],
+    "fill_training_rows": 1127498,
+    "pnl_training_rows": 271554
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202605,
+    "latency_ms": 100,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604
+    ],
+    "fill_training_rows": 1333878,
+    "pnl_training_rows": 301586
+  },
+  {
+    "scheme": "frozen",
+    "eval_months": [
+      202606,
+      202607
+    ],
+    "latency_ms": 100,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604,
+      202605
+    ],
+    "fill_training_rows": 1531892,
+    "pnl_training_rows": 330360
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202601,
+    "latency_ms": 250,
+    "train_months": [
+      202510,
+      202511,
+      202512
+    ],
+    "fill_training_rows": 630754,
+    "pnl_training_rows": 210592
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202602,
+    "latency_ms": 250,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601
+    ],
+    "fill_training_rows": 822078,
+    "pnl_training_rows": 270122
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202603,
+    "latency_ms": 250,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602
+    ],
+    "fill_training_rows": 944140,
+    "pnl_training_rows": 288112
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202604,
+    "latency_ms": 250,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603
+    ],
+    "fill_training_rows": 1127498,
+    "pnl_training_rows": 326300
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202605,
+    "latency_ms": 250,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604
+    ],
+    "fill_training_rows": 1333878,
+    "pnl_training_rows": 362988
+  },
+  {
+    "scheme": "frozen",
+    "eval_months": [
+      202606,
+      202607
+    ],
+    "latency_ms": 250,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604,
+      202605
+    ],
+    "fill_training_rows": 1531892,
+    "pnl_training_rows": 398076
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202601,
+    "latency_ms": 500,
+    "train_months": [
+      202510,
+      202511,
+      202512
+    ],
+    "fill_training_rows": 630754,
+    "pnl_training_rows": 285398
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202602,
+    "latency_ms": 500,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601
+    ],
+    "fill_training_rows": 822078,
+    "pnl_training_rows": 365295
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202603,
+    "latency_ms": 500,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602
+    ],
+    "fill_training_rows": 944140,
+    "pnl_training_rows": 389897
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202604,
+    "latency_ms": 500,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603
+    ],
+    "fill_training_rows": 1127498,
+    "pnl_training_rows": 441623
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202605,
+    "latency_ms": 500,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604
+    ],
+    "fill_training_rows": 1333878,
+    "pnl_training_rows": 491273
+  },
+  {
+    "scheme": "frozen",
+    "eval_months": [
+      202606,
+      202607
+    ],
+    "latency_ms": 500,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604,
+      202605
+    ],
+    "fill_training_rows": 1531892,
+    "pnl_training_rows": 538622
+  }
+]

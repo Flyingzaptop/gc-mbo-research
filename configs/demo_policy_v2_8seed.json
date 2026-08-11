@@ -1,0 +1,122 @@
+{
+  "mode": "shadow_only_experimental_8seed",
+  "instrument": "cTrader XAUUSD",
+  "size_lots": 0.01,
+  "direction": "long_only",
+  "entry_execution": "current cTrader ask",
+  "exit_execution": "current cTrader bid",
+  "exit_seconds": 60,
+  "exit_timer_anchor": "confirmed broker entry fill timestamp; shadow replay uses modeled entry execution timestamp",
+  "position_limit": 1,
+  "execution_guards": {
+    "max_quote_age_ms": 3000,
+    "action_on_stale_quote": "skip that decision; evaluate a later eligible decision only after fresh BBO; delay due exit until fresh BBO"
+  },
+  "minimum_lstm_votes": 8,
+  "minimum_armed_wait_seconds": 30,
+  "minimum_retrace_ticks": 1.0,
+  "last_allowed_utc_hour": 15,
+  "commission": {
+    "type": "USD_PER_MILLION_USD",
+    "rate_usd_per_million_per_side": 25.0,
+    "position_units": 1.0,
+    "source": "read-only cTrader ProtoOASymbol metadata"
+  },
+  "signal_source": "most-liquid outright CME GC reconstructed MBO",
+  "feature_semantics": "side_resolved_v1_excludes_T_side_N_from_rolling_vwap",
+  "event": "armed 5-minute rolling VWAP excursion with at least 1 GC tick retrace",
+  "decision_cadence": "minute boundary using causal 1-second packets",
+  "allowed_utc_hours": "00:00 through 15:59",
+  "xgboost": {
+    "model_path": "artifacts/models/minute_boundary_xgb_v4/model_120s.ubj",
+    "best_iteration": 14,
+    "threshold": -0.07151313793438445
+  },
+  "context_lstm": [
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_v1/model.pt",
+      "threshold": 0.10691650390624963
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed43/model.pt",
+      "threshold": 0.04153788663903052
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed44/model.pt",
+      "threshold": 0.11883143352640085
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed45/model.pt",
+      "threshold": 0.08454578899515164
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed46/model.pt",
+      "threshold": 0.07543556371228455
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed47/model.pt",
+      "threshold": 0.37838850350215525
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed48/model.pt",
+      "threshold": 0.41400050511853603
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed49/model.pt",
+      "threshold": 0.21420391635237068
+    }
+  ],
+  "consensus": "XGBoost and all 8 independently initialized LSTM models must cross their thresholds for the first time on the same eligible minute",
+  "live_entry_gate": {
+    "reset_policy": "never",
+    "shadow_window": 20,
+    "requires_full_window": true,
+    "requires_trailing_net_pnl_above_usd": 0.0
+  },
+  "historical_exact_bbo": {
+    "trades": 11,
+    "net_pnl_usd": 25.94,
+    "win_rate_pct": 81.82,
+    "profit_factor": 78.618,
+    "max_drawdown_pct": 0.033,
+    "latency_1000ms_pnl_usd": 22.11,
+    "latency_2000ms_pnl_usd": 22.32,
+    "latency_5000ms_pnl_usd": 22.48
+  },
+  "expanding_walk_forward_exact": {
+    "warning": "Post-hoc seed-sweep diagnostic; not a pristine prospective selection.",
+    "shadow_candidates": 116,
+    "net_pnl_usd": 113.11,
+    "positive_test_months": 2,
+    "test_months": 3,
+    "latency_1000ms_net_pnl_usd": 74.61,
+    "latency_1000ms_profit_factor": 1.329,
+    "latency_1000ms_max_drawdown_pct": 6.012,
+    "latency_1000ms_positive_test_months": 1,
+    "latency_1000ms_trailing20_gate_live_trades": 50,
+    "latency_1000ms_trailing20_gate_net_pnl_usd": 93.41,
+    "latency_1000ms_trailing20_gate_profit_factor": 2.201,
+    "latency_1000ms_trailing20_gate_max_drawdown_pct": 3.143,
+    "latency_5000ms_net_pnl_usd": 26.39,
+    "latency_5000ms_profit_factor": 1.111,
+    "latency_5000ms_max_drawdown_pct": 7.585,
+    "latency_5000ms_positive_test_months": 1,
+    "latency_5000ms_trailing20_gate_live_trades": 47,
+    "latency_5000ms_trailing20_gate_net_pnl_usd": 57.41,
+    "latency_5000ms_trailing20_gate_profit_factor": 1.699,
+    "latency_5000ms_trailing20_gate_max_drawdown_pct": 2.333,
+    "trailing20_gate_continuous_live_trades": 58,
+    "trailing20_gate_continuous_net_pnl_usd": 108.71,
+    "trailing20_gate_continuous_profit_factor": 2.366,
+    "trailing20_gate_continuous_max_drawdown_pct": 2.812,
+    "trailing20_gate_reset_live_trades": 38,
+    "trailing20_gate_reset_net_pnl_usd": 121.53,
+    "trailing20_gate_reset_profit_factor": 4.602,
+    "trailing20_gate_reset_max_drawdown_pct": 1.048,
+    "trailing20_gate_confirmation_seeded_live_trades": 54,
+    "trailing20_gate_confirmation_seeded_net_pnl_usd": 100.85,
+    "trailing20_gate_confirmation_seeded_profit_factor": 2.421,
+    "trailing20_gate_confirmation_seeded_max_drawdown_pct": 2.263,
+    "trailing20_gate_confirmation_seeded_negative_test_months": 1
+  }
+}

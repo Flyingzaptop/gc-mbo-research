@@ -1,0 +1,276 @@
+{
+  "strategy": {
+    "config_id": "min0_a50_t30_xg10",
+    "entry_spread_guard_ticks": 10.0,
+    "selection_note": "Central point of the precomputed profitable neighborhood; not the ex-post maximum."
+  },
+  "splits": {
+    "train": {
+      "trades": 28,
+      "total_pnl_usd": 42.00000000000091,
+      "mean_pnl_usd": 1.5000000000000324,
+      "median_pnl_usd": 4.350000000000136,
+      "win_rate": 0.75,
+      "profit_factor": 1.4233870967742093,
+      "max_trade_equity_drawdown_usd": 40.69999999999891,
+      "worst_trade_usd": -39.79999999999927,
+      "best_trade_usd": 20.0,
+      "positive_months": 6,
+      "months_traded": 8,
+      "median_duration_seconds": 908.026045026,
+      "maximum_duration_seconds": 3600.006119888,
+      "median_entry_spread_ticks": 4.0,
+      "maximum_entry_spread_ticks": 8.0,
+      "median_exit_spread_ticks": 4.0,
+      "maximum_exit_spread_ticks": 10.0,
+      "median_entry_bbo_age_ms": 40.132171,
+      "maximum_entry_bbo_age_ms": 466.907439,
+      "median_exit_bbo_age_ms": 14.831068,
+      "maximum_exit_bbo_age_ms": 372.106839,
+      "exit_reasons": {
+        "profit_trail": 22,
+        "time_or_block": 6
+      }
+    },
+    "validation": {
+      "trades": 3,
+      "total_pnl_usd": 4.800000000000182,
+      "mean_pnl_usd": 1.6000000000000607,
+      "median_pnl_usd": 1.6000000000003638,
+      "win_rate": 1.0,
+      "profit_factor": null,
+      "max_trade_equity_drawdown_usd": 0.0,
+      "worst_trade_usd": 0.8999999999996362,
+      "best_trade_usd": 2.300000000000182,
+      "positive_months": 1,
+      "months_traded": 1,
+      "median_duration_seconds": 222.983042446,
+      "maximum_duration_seconds": 710.060829884,
+      "median_entry_spread_ticks": 5.0,
+      "maximum_entry_spread_ticks": 5.0,
+      "median_exit_spread_ticks": 4.0,
+      "maximum_exit_spread_ticks": 5.0,
+      "median_entry_bbo_age_ms": 30.860473,
+      "maximum_entry_bbo_age_ms": 61.190715,
+      "median_exit_bbo_age_ms": 31.656443,
+      "maximum_exit_bbo_age_ms": 39.051163,
+      "exit_reasons": {
+        "profit_trail": 3
+      }
+    },
+    "test": {
+      "trades": 3,
+      "total_pnl_usd": 13.299999999999727,
+      "mean_pnl_usd": 4.433333333333242,
+      "median_pnl_usd": 1.699999999999818,
+      "win_rate": 0.6666666666666666,
+      "profit_factor": 5.290322580645199,
+      "max_trade_equity_drawdown_usd": 3.099999999999909,
+      "worst_trade_usd": -3.099999999999909,
+      "best_trade_usd": 14.699999999999818,
+      "positive_months": 1,
+      "months_traded": 1,
+      "median_duration_seconds": 2980.257902974,
+      "maximum_duration_seconds": 3599.799553628,
+      "median_entry_spread_ticks": 4.0,
+      "maximum_entry_spread_ticks": 5.0,
+      "median_exit_spread_ticks": 4.0,
+      "maximum_exit_spread_ticks": 5.0,
+      "median_entry_bbo_age_ms": 24.001501,
+      "maximum_entry_bbo_age_ms": 272.593559,
+      "median_exit_bbo_age_ms": 14.690585,
+      "maximum_exit_bbo_age_ms": 213.705955,
+      "exit_reasons": {
+        "profit_trail": 2,
+        "time_or_block": 1
+      }
+    }
+  },
+  "all": {
+    "trades": 34,
+    "total_pnl_usd": 60.10000000000082,
+    "mean_pnl_usd": 1.7676470588235536,
+    "median_pnl_usd": 3.849999999999909,
+    "win_rate": 0.7647058823529411,
+    "profit_factor": 1.5874877810361856,
+    "max_trade_equity_drawdown_usd": 40.69999999999891,
+    "worst_trade_usd": -39.79999999999927,
+    "best_trade_usd": 20.0,
+    "positive_months": 8,
+    "months_traded": 10,
+    "median_duration_seconds": 908.026045026,
+    "maximum_duration_seconds": 3600.006119888,
+    "median_entry_spread_ticks": 4.0,
+    "maximum_entry_spread_ticks": 8.0,
+    "median_exit_spread_ticks": 4.0,
+    "maximum_exit_spread_ticks": 10.0,
+    "median_entry_bbo_age_ms": 33.698512,
+    "maximum_entry_bbo_age_ms": 466.907439,
+    "median_exit_bbo_age_ms": 15.116079,
+    "maximum_exit_bbo_age_ms": 372.106839,
+    "exit_reasons": {
+      "profit_trail": 27,
+      "time_or_block": 7
+    }
+  },
+  "train_inference": {
+    "trade_bootstrap": {
+      "mean_95pct_ci_usd": [
+        -3.54285714285712,
+        5.664285714285613
+      ],
+      "bootstrap_probability_mean_positive": 0.750015
+    },
+    "month_bootstrap": {
+      "mean_95pct_ci_usd": [
+        -13.98749999999933,
+        22.075000000000216
+      ],
+      "bootstrap_probability_mean_positive": 0.71648
+    },
+    "one_sided_t_test_p_value": 0.26966054307238013,
+    "one_sided_sign_test_p_value": 0.006270475685596466,
+    "warning": "Exploratory p-values; they do not correct for the large prior strategy search."
+  },
+  "all_direction_randomization": {
+    "observed_total_pnl_usd": 60.10000000000082,
+    "counter_direction_total_pnl_usd": -122.29999999999836,
+    "random_direction_expected_total_pnl_usd": -31.229735999998766,
+    "random_direction_95pct_interval_usd": [
+      -165.49999999999682,
+      103.10250000000146
+    ],
+    "one_sided_randomization_p_value": 0.10097949510252449
+  },
+  "all_concentration": {
+    "total_without_best_trade_usd": 40.10000000000082,
+    "total_without_two_best_trades_usd": 25.400000000001,
+    "best_trade_share_of_total": 0.33277870216305705,
+    "leave_one_month_out_min_total_usd": 23.90000000000009,
+    "leave_one_month_out_max_total_usd": 100.79999999999973,
+    "largest_positive_month_share_of_total": 0.6023294509151453
+  },
+  "cost_stress": {
+    "train": [
+      {
+        "extra_round_trip_cost_usd": 0.0,
+        "trades": 28,
+        "total_pnl_usd": 42.00000000000091,
+        "mean_pnl_usd": 1.5000000000000324,
+        "profit_factor": 1.4233870967742093
+      },
+      {
+        "extra_round_trip_cost_usd": 0.25,
+        "trades": 28,
+        "total_pnl_usd": 35.00000000000091,
+        "mean_pnl_usd": 1.2500000000000324,
+        "profit_factor": 1.3467062902427087
+      },
+      {
+        "extra_round_trip_cost_usd": 0.5,
+        "trades": 28,
+        "total_pnl_usd": 28.00000000000091,
+        "mean_pnl_usd": 1.0000000000000324,
+        "profit_factor": 1.2726387536514248
+      },
+      {
+        "extra_round_trip_cost_usd": 1.0,
+        "trades": 28,
+        "total_pnl_usd": 14.00000000000091,
+        "mean_pnl_usd": 0.5000000000000325,
+        "profit_factor": 1.131826741996244
+      },
+      {
+        "extra_round_trip_cost_usd": 2.0,
+        "trades": 28,
+        "total_pnl_usd": -13.99999999999909,
+        "mean_pnl_usd": -0.4999999999999675,
+        "profit_factor": 0.8774080560420383
+      }
+    ],
+    "validation": [
+      {
+        "extra_round_trip_cost_usd": 0.0,
+        "trades": 3,
+        "total_pnl_usd": 4.800000000000182,
+        "mean_pnl_usd": 1.6000000000000607,
+        "profit_factor": null
+      },
+      {
+        "extra_round_trip_cost_usd": 0.25,
+        "trades": 3,
+        "total_pnl_usd": 4.050000000000182,
+        "mean_pnl_usd": 1.3500000000000607,
+        "profit_factor": null
+      },
+      {
+        "extra_round_trip_cost_usd": 0.5,
+        "trades": 3,
+        "total_pnl_usd": 3.300000000000182,
+        "mean_pnl_usd": 1.1000000000000607,
+        "profit_factor": null
+      },
+      {
+        "extra_round_trip_cost_usd": 1.0,
+        "trades": 3,
+        "total_pnl_usd": 1.800000000000182,
+        "mean_pnl_usd": 0.6000000000000606,
+        "profit_factor": 18.999999999936335
+      },
+      {
+        "extra_round_trip_cost_usd": 2.0,
+        "trades": 3,
+        "total_pnl_usd": -1.199999999999818,
+        "mean_pnl_usd": -0.39999999999993935,
+        "profit_factor": 0.20000000000012128
+      }
+    ],
+    "test": [
+      {
+        "extra_round_trip_cost_usd": 0.0,
+        "trades": 3,
+        "total_pnl_usd": 13.299999999999727,
+        "mean_pnl_usd": 4.433333333333242,
+        "profit_factor": 5.290322580645199
+      },
+      {
+        "extra_round_trip_cost_usd": 0.25,
+        "trades": 3,
+        "total_pnl_usd": 12.549999999999727,
+        "mean_pnl_usd": 4.183333333333242,
+        "profit_factor": 4.746268656716438
+      },
+      {
+        "extra_round_trip_cost_usd": 0.5,
+        "trades": 3,
+        "total_pnl_usd": 11.799999999999727,
+        "mean_pnl_usd": 3.9333333333332425,
+        "profit_factor": 4.277777777777785
+      },
+      {
+        "extra_round_trip_cost_usd": 1.0,
+        "trades": 3,
+        "total_pnl_usd": 10.299999999999727,
+        "mean_pnl_usd": 3.4333333333332425,
+        "profit_factor": 3.512195121951209
+      },
+      {
+        "extra_round_trip_cost_usd": 2.0,
+        "trades": 3,
+        "total_pnl_usd": 7.299999999999727,
+        "mean_pnl_usd": 2.4333333333332425,
+        "profit_factor": 2.3518518518517784
+      }
+    ]
+  },
+  "surface_robustness": {
+    "configs": 90,
+    "train_qualified_configs": 90,
+    "qualified_positive_in_validation": 90,
+    "qualified_positive_in_test": 90,
+    "qualified_positive_in_both": 90,
+    "median_pairwise_config_pnl_correlation": 0.8963067477122246,
+    "minimum_pairwise_config_pnl_correlation": 0.6800337142826206,
+    "warning": "Configurations share entry days and are not independent confirmations."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "rules": 468,
+  "ledger_rows": 70564,
+  "qualified_rules": 0,
+  "qualification": ">=6/8 positive months, all months traded, positive total, >=80 trades, PF>1",
+  "top": [
+    {
+      "rule_id": "OFB_r60_b1_flow_book_s0.50_c150_mid",
+      "trades": 142,
+      "total_pnl": 59.400000000006,
+      "mean_pnl": 0.4183098591549719,
+      "win_rate": 0.5563380281690141,
+      "profit_factor": 1.0775456919060133,
+      "positive_months": 5,
+      "months_traded": 8,
+      "worst_month": -78.99999999999909
+    },
+    {
+      "rule_id": "OFB_r60_b1_flow_s0.50_c150_mid",
+      "trades": 142,
+      "total_pnl": 50.10000000000582,
+      "mean_pnl": 0.3528169014084917,
+      "win_rate": 0.5492957746478874,
+      "profit_factor": 1.0644290123456868,
+      "positive_months": 5,
+      "months_traded": 8,
+      "worst_month": -77.39999999999873
+    },
+    {
+      "rule_id": "OFB_r30_b1_flow_s0.50_c150_opposite",
+      "trades": 152,
+      "total_pnl": 16.60000000000855,
+      "mean_pnl": 0.10921052631584571,
+      "win_rate": 0.3815789473684211,
+      "profit_factor": 1.017074675992603,
+      "positive_months": 5,
+      "months_traded": 8,
+      "worst_month": -112.90000000000055
+    },
+    {
+      "rule_id": "OFB_r30_b1_flow_book_s0.50_c150_opposite",
+      "trades": 152,
+      "total_pnl": 9.600000000009004,
+      "mean_pnl": 0.06315789473690134,
+      "win_rate": 0.3815789473684211,
+      "profit_factor": 1.009855251000933,
+      "positive_months": 5,
+      "months_traded": 8,
+      "worst_month": -116.199999999998
+    },
+    {
+      "rule_id": "OFB_r60_b1_flow_book_s0.50_c100_mid",
+      "trades": 142,
+      "total_pnl": -2.799999999991087,
+      "mean_pnl": -0.019718309859092162,
+      "win_rate": 0.5,
+      "profit_factor": 0.9960690720202287,
+      "positive_months": 5,
+      "months_traded": 8,
+      "worst_month": -97.79999999999836
+    },
+    {
+      "rule_id": "OFB_r60_b3_flow_book_s0.50_c150_mid",
+      "trades": 142,
+      "total_pnl": -8.899999999995089,
+      "mean_pnl": -0.06267605633799359,
+      "win_rate": 0.5352112676056338,
+      "profit_factor": 0.9889892366695594,
+      "positive_months": 5,
+      "months_traded": 8,
+      "worst_month": -78.99999999999909
+    },
+    {
+      "rule_id": "OFB_r60_b3_flow_s0.50_c150_mid",
+      "trades": 142,
+      "total_pnl": -18.19999999999527,
+      "mean_pnl": -0.12816901408447373,
+      "win_rate": 0.528169014084507,
+      "profit_factor": 0.9778021709964687,
+      "positive_months": 5,
+      "months_traded": 8,
+      "worst_month": -77.39999999999873
+    },
+    {
+      "rule_id": "OFB_r60_b1_none_s0.50_c100_mid",
+      "trades": 144,
+      "total_pnl": -25.199999999998,
+      "mean_pnl": -0.1749999999999861,
+      "win_rate": 0.4652777777777778,
+      "profit_factor": 0.9675592173017533,
+      "positive_months": 5,
+      "months_traded": 8,
+      "worst_month": -155.49999999999818
+    },
+    {
+      "rule_id": "OFB_r30_b3_none_s0.50_c50_opposite",
+      "trades": 152,
+      "total_pnl": -26.199999999989814,
+      "mean_pnl": -0.17236842105256456,
+      "win_rate": 0.25,
+      "profit_factor": 0.959951085295032,
+      "positive_months": 5,
+      "months_traded": 8,
+      "worst_month": -41.29999999999882
+    },
+    {
+      "rule_id": "OFB_r30_b1_none_s0.50_c75_opposite",
+      "trades": 154,
+      "total_pnl": -35.09999999999718,
+      "mean_pnl": -0.22792207792205962,
+      "win_rate": 0.3051948051948052,
+      "profit_factor": 0.957521481302194,
+      "positive_months": 5,
+      "months_traded": 8,
+      "worst_month": -65.300000000002
+    }
+  ]
+}

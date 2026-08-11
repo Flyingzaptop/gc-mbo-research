@@ -1,0 +1,42 @@
+{
+  "rule": "attack>=10 lots/500ms; same-level visible refill>=50%; price holds; pressure quiet>=100ms; opposite direction",
+  "events": {
+    "train": 11195,
+    "june": 733,
+    "july": 666
+  },
+  "best_maker_on_june": {
+    "split": "june",
+    "order_ttl_s": 0.25,
+    "post_fill_horizon_s": 60.0,
+    "attempts": 690,
+    "fills": 125,
+    "scored_fills": 125,
+    "cancel_race_fills": 15,
+    "unscored_fills": 0,
+    "fill_rate": 0.18115942028985507,
+    "signal_age_at_fill_mean_s": 0.12119164712,
+    "signal_age_at_fill_median_s": 0.113000576,
+    "signal_age_at_fill_p90_s": 0.2568656336000001,
+    "net_ev_usd": -1.96,
+    "net_sum_usd": -245.0,
+    "positive_day_rate": 0.5909090909090909
+  },
+  "same_cell_july": {
+    "split": "july",
+    "order_ttl_s": 0.25,
+    "post_fill_horizon_s": 60.0,
+    "attempts": 646,
+    "fills": 71,
+    "scored_fills": 69,
+    "cancel_race_fills": 6,
+    "unscored_fills": 2,
+    "fill_rate": 0.10990712074303406,
+    "signal_age_at_fill_mean_s": 0.12838137000000002,
+    "signal_age_at_fill_median_s": 0.128472458,
+    "signal_age_at_fill_p90_s": 0.218724362,
+    "net_ev_usd": -121.52173913043478,
+    "net_sum_usd": -8385.0,
+    "positive_day_rate": 0.18181818181818182
+  }
+}

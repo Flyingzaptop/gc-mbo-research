@@ -1,0 +1,54 @@
+{
+  "fixed_score_reference_horizon_s": 1.0,
+  "fixed_score_max_abs_july_ic": 0.08443339156608487,
+  "maker_selected_on_june": {
+    "split": "june",
+    "signal_horizon_s": 0.1,
+    "order_ttl_s": 1.0,
+    "post_fill_horizon_s": 1800.0,
+    "attempts": 946,
+    "fills": 232,
+    "scored_fills": 226,
+    "cancel_race_fills": 4,
+    "unscored_fills": 6,
+    "fill_rate": 0.2452431289640592,
+    "signal_age_at_fill_mean_s": 0.32814734157758624,
+    "signal_age_at_fill_median_s": 0.24109560400000002,
+    "signal_age_at_fill_p90_s": 0.8366773776,
+    "net_ev_usd": 183.4513274336283,
+    "net_sum_usd": 41460.0,
+    "positive_day_rate": 0.5454545454545454
+  },
+  "maker_same_cell_july": {
+    "split": "july",
+    "signal_horizon_s": 0.1,
+    "order_ttl_s": 1.0,
+    "post_fill_horizon_s": 1800.0,
+    "attempts": 722,
+    "fills": 173,
+    "scored_fills": 164,
+    "cancel_race_fills": 2,
+    "unscored_fills": 9,
+    "fill_rate": 0.23961218836565096,
+    "signal_age_at_fill_mean_s": 0.3484300130520231,
+    "signal_age_at_fill_median_s": 0.247290848,
+    "signal_age_at_fill_p90_s": 0.8789189228000002,
+    "net_ev_usd": 13.597560975609756,
+    "net_sum_usd": 2230.0,
+    "positive_day_rate": 0.47619047619047616
+  },
+  "thresholds_from_train_oof": {
+    "0.01": [
+      -0.18845656325955065,
+      0.22995556653745777
+    ],
+    "0.05": [
+      -0.1336488874431738,
+      0.15420180812779227
+    ],
+    "0.1": [
+      -0.10384747770944504,
+      0.1211718366291767
+    ]
+  }
+}

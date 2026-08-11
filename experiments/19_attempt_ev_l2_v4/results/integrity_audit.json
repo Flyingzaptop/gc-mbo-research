@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "checks": {
+    "all_ledgers_matched_candidate": true,
+    "all_ledgers_matched_target": true,
+    "fills_before_cancel_ack": true,
+    "net_matches_target": true,
+    "exit_ts_matches_target": true,
+    "exit_raw_matches_target": true,
+    "executable_arithmetic": true,
+    "no_overlapping_positions": true,
+    "no_fallback_exit_reason": true,
+    "positive_actions_have_positive_score": true,
+    "no_trade_has_zero_reported_score": true
+  },
+  "ledger_rows": 9143,
+  "overlaps": 0,
+  "max_abs_pnl_arithmetic_error_usd": 4.547473508864641e-13,
+  "reset_force_close_rows": 545,
+  "eof_force_close_rows": 53,
+  "alignment_pass": true,
+  "all_replay_audits_pass": true
+}

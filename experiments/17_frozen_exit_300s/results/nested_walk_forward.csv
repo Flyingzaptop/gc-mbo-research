@@ -1,0 +1,4 @@
+eval_month,training_months,selected_policy,selection_score,eval_trades,eval_net_usd,eval_mtm_max_drawdown_usd
+202603,"202601,202602",barrier_40t,805.0,175,-5715.0,-9440.0
+202604,"202601,202602,202603",fixed_60s,-4385.0,112,-6000.0,-9185.0
+202605,"202601,202602,202603,202604",barrier_40t,-6665.0,106,-1370.0,-4255.0

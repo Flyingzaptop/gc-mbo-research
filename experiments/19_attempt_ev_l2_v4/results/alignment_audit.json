@@ -1,0 +1,644 @@
+{
+  "pass": true,
+  "months": [
+    {
+      "month": 202510,
+      "rows": 112932,
+      "model_feature_count": 85,
+      "alignment_delay_ms_min": 6.3e-05,
+      "alignment_delay_ms_median": 84.820828,
+      "alignment_delay_ms_max": 999.983713,
+      "checks": {
+        "row_counts_match": true,
+        "month_column_exact": true,
+        "signal_indices_in_range": true,
+        "candidate_is_cadence_plus_50ms": true,
+        "candidate_ts_matches_alignment": true,
+        "event_ts_matches_alignment": true,
+        "alignment_delay_exact": true,
+        "alignment_is_nonnegative": true,
+        "alignment_within_1s": true,
+        "entry_bid_matches_aligned_bbo": true,
+        "entry_ask_matches_aligned_bbo": true,
+        "all_model_features_finite": true,
+        "future_columns_excluded": true,
+        "timestamps_excluded_from_model": true,
+        "labels_L50": true,
+        "labels_L100": true,
+        "labels_L250": true,
+        "labels_L500": true
+      },
+      "latencies": {
+        "50": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "100": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "250": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "500": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "month": 202511,
+      "rows": 92253,
+      "model_feature_count": 85,
+      "alignment_delay_ms_min": 0.000431,
+      "alignment_delay_ms_median": 101.186983,
+      "alignment_delay_ms_max": 999.847293,
+      "checks": {
+        "row_counts_match": true,
+        "month_column_exact": true,
+        "signal_indices_in_range": true,
+        "candidate_is_cadence_plus_50ms": true,
+        "candidate_ts_matches_alignment": true,
+        "event_ts_matches_alignment": true,
+        "alignment_delay_exact": true,
+        "alignment_is_nonnegative": true,
+        "alignment_within_1s": true,
+        "entry_bid_matches_aligned_bbo": true,
+        "entry_ask_matches_aligned_bbo": true,
+        "all_model_features_finite": true,
+        "future_columns_excluded": true,
+        "timestamps_excluded_from_model": true,
+        "labels_L50": true,
+        "labels_L100": true,
+        "labels_L250": true,
+        "labels_L500": true
+      },
+      "latencies": {
+        "50": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "100": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "250": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "500": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "month": 202512,
+      "rows": 110192,
+      "model_feature_count": 85,
+      "alignment_delay_ms_min": 0.000225,
+      "alignment_delay_ms_median": 81.520612,
+      "alignment_delay_ms_max": 999.945071,
+      "checks": {
+        "row_counts_match": true,
+        "month_column_exact": true,
+        "signal_indices_in_range": true,
+        "candidate_is_cadence_plus_50ms": true,
+        "candidate_ts_matches_alignment": true,
+        "event_ts_matches_alignment": true,
+        "alignment_delay_exact": true,
+        "alignment_is_nonnegative": true,
+        "alignment_within_1s": true,
+        "entry_bid_matches_aligned_bbo": true,
+        "entry_ask_matches_aligned_bbo": true,
+        "all_model_features_finite": true,
+        "future_columns_excluded": true,
+        "timestamps_excluded_from_model": true,
+        "labels_L50": true,
+        "labels_L100": true,
+        "labels_L250": true,
+        "labels_L500": true
+      },
+      "latencies": {
+        "50": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "100": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "250": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "500": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "month": 202601,
+      "rows": 95662,
+      "model_feature_count": 85,
+      "alignment_delay_ms_min": 5e-06,
+      "alignment_delay_ms_median": 79.780878,
+      "alignment_delay_ms_max": 999.854125,
+      "checks": {
+        "row_counts_match": true,
+        "month_column_exact": true,
+        "signal_indices_in_range": true,
+        "candidate_is_cadence_plus_50ms": true,
+        "candidate_ts_matches_alignment": true,
+        "event_ts_matches_alignment": true,
+        "alignment_delay_exact": true,
+        "alignment_is_nonnegative": true,
+        "alignment_within_1s": true,
+        "entry_bid_matches_aligned_bbo": true,
+        "entry_ask_matches_aligned_bbo": true,
+        "all_model_features_finite": true,
+        "future_columns_excluded": true,
+        "timestamps_excluded_from_model": true,
+        "labels_L50": true,
+        "labels_L100": true,
+        "labels_L250": true,
+        "labels_L500": true
+      },
+      "latencies": {
+        "50": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "100": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "250": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "500": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "month": 202602,
+      "rows": 61031,
+      "model_feature_count": 85,
+      "alignment_delay_ms_min": 0.000601,
+      "alignment_delay_ms_median": 119.083135,
+      "alignment_delay_ms_max": 999.982475,
+      "checks": {
+        "row_counts_match": true,
+        "month_column_exact": true,
+        "signal_indices_in_range": true,
+        "candidate_is_cadence_plus_50ms": true,
+        "candidate_ts_matches_alignment": true,
+        "event_ts_matches_alignment": true,
+        "alignment_delay_exact": true,
+        "alignment_is_nonnegative": true,
+        "alignment_within_1s": true,
+        "entry_bid_matches_aligned_bbo": true,
+        "entry_ask_matches_aligned_bbo": true,
+        "all_model_features_finite": true,
+        "future_columns_excluded": true,
+        "timestamps_excluded_from_model": true,
+        "labels_L50": true,
+        "labels_L100": true,
+        "labels_L250": true,
+        "labels_L500": true
+      },
+      "latencies": {
+        "50": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "100": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "250": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "500": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "month": 202603,
+      "rows": 91679,
+      "model_feature_count": 85,
+      "alignment_delay_ms_min": 8.5e-05,
+      "alignment_delay_ms_median": 59.728233,
+      "alignment_delay_ms_max": 999.963015,
+      "checks": {
+        "row_counts_match": true,
+        "month_column_exact": true,
+        "signal_indices_in_range": true,
+        "candidate_is_cadence_plus_50ms": true,
+        "candidate_ts_matches_alignment": true,
+        "event_ts_matches_alignment": true,
+        "alignment_delay_exact": true,
+        "alignment_is_nonnegative": true,
+        "alignment_within_1s": true,
+        "entry_bid_matches_aligned_bbo": true,
+        "entry_ask_matches_aligned_bbo": true,
+        "all_model_features_finite": true,
+        "future_columns_excluded": true,
+        "timestamps_excluded_from_model": true,
+        "labels_L50": true,
+        "labels_L100": true,
+        "labels_L250": true,
+        "labels_L500": true
+      },
+      "latencies": {
+        "50": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "100": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "250": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "500": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "month": 202604,
+      "rows": 103190,
+      "model_feature_count": 85,
+      "alignment_delay_ms_min": 0.000163,
+      "alignment_delay_ms_median": 73.859748,
+      "alignment_delay_ms_max": 999.902901,
+      "checks": {
+        "row_counts_match": true,
+        "month_column_exact": true,
+        "signal_indices_in_range": true,
+        "candidate_is_cadence_plus_50ms": true,
+        "candidate_ts_matches_alignment": true,
+        "event_ts_matches_alignment": true,
+        "alignment_delay_exact": true,
+        "alignment_is_nonnegative": true,
+        "alignment_within_1s": true,
+        "entry_bid_matches_aligned_bbo": true,
+        "entry_ask_matches_aligned_bbo": true,
+        "all_model_features_finite": true,
+        "future_columns_excluded": true,
+        "timestamps_excluded_from_model": true,
+        "labels_L50": true,
+        "labels_L100": true,
+        "labels_L250": true,
+        "labels_L500": true
+      },
+      "latencies": {
+        "50": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "100": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "250": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "500": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "month": 202605,
+      "rows": 99007,
+      "model_feature_count": 85,
+      "alignment_delay_ms_min": 0.000335,
+      "alignment_delay_ms_median": 76.455167,
+      "alignment_delay_ms_max": 999.918997,
+      "checks": {
+        "row_counts_match": true,
+        "month_column_exact": true,
+        "signal_indices_in_range": true,
+        "candidate_is_cadence_plus_50ms": true,
+        "candidate_ts_matches_alignment": true,
+        "event_ts_matches_alignment": true,
+        "alignment_delay_exact": true,
+        "alignment_is_nonnegative": true,
+        "alignment_within_1s": true,
+        "entry_bid_matches_aligned_bbo": true,
+        "entry_ask_matches_aligned_bbo": true,
+        "all_model_features_finite": true,
+        "future_columns_excluded": true,
+        "timestamps_excluded_from_model": true,
+        "labels_L50": true,
+        "labels_L100": true,
+        "labels_L250": true,
+        "labels_L500": true
+      },
+      "latencies": {
+        "50": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "100": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "250": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "500": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "month": 202606,
+      "rows": 110972,
+      "model_feature_count": 85,
+      "alignment_delay_ms_min": 0.000147,
+      "alignment_delay_ms_median": 59.560743,
+      "alignment_delay_ms_max": 999.960561,
+      "checks": {
+        "row_counts_match": true,
+        "month_column_exact": true,
+        "signal_indices_in_range": true,
+        "candidate_is_cadence_plus_50ms": true,
+        "candidate_ts_matches_alignment": true,
+        "event_ts_matches_alignment": true,
+        "alignment_delay_exact": true,
+        "alignment_is_nonnegative": true,
+        "alignment_within_1s": true,
+        "entry_bid_matches_aligned_bbo": true,
+        "entry_ask_matches_aligned_bbo": true,
+        "all_model_features_finite": true,
+        "future_columns_excluded": true,
+        "timestamps_excluded_from_model": true,
+        "labels_L50": true,
+        "labels_L100": true,
+        "labels_L250": true,
+        "labels_L500": true
+      },
+      "latencies": {
+        "50": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "100": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "250": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "500": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "month": 202607,
+      "rows": 103243,
+      "model_feature_count": 85,
+      "alignment_delay_ms_min": 1.5e-05,
+      "alignment_delay_ms_median": 69.527555,
+      "alignment_delay_ms_max": 999.836647,
+      "checks": {
+        "row_counts_match": true,
+        "month_column_exact": true,
+        "signal_indices_in_range": true,
+        "candidate_is_cadence_plus_50ms": true,
+        "candidate_ts_matches_alignment": true,
+        "event_ts_matches_alignment": true,
+        "alignment_delay_exact": true,
+        "alignment_is_nonnegative": true,
+        "alignment_within_1s": true,
+        "entry_bid_matches_aligned_bbo": true,
+        "entry_ask_matches_aligned_bbo": true,
+        "all_model_features_finite": true,
+        "future_columns_excluded": true,
+        "timestamps_excluded_from_model": true,
+        "labels_L50": true,
+        "labels_L100": true,
+        "labels_L250": true,
+        "labels_L500": true
+      },
+      "latencies": {
+        "50": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "100": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "250": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        },
+        "500": {
+          "row_count": true,
+          "sample_index_equals_feature_row": true,
+          "signal_ts_equals_feature_event_ts": true,
+          "arrival_ts_is_signal_plus_latency": true,
+          "instrument_ids_present_for_valid_entries": true
+        }
+      },
+      "pass": true
+    }
+  ],
+  "causal_source_review": {
+    "cadence_features": "Trailing rolling windows at the cadence row; candidate_ts is exactly cadence ts + 50 ms.",
+    "l3_snapshot": "Rust emits features immediately after the complete F_LAST event at event_ts; labels use that same event_ts as signal_ts.",
+    "refill_unrestored": "A trade contributes to lag L only when trade_ts + L <= feature_ts; partially observed future refill windows are excluded.",
+    "alignment_delay_ms": "Known at the decision event and equals (event_ts - candidate_ts)/1e6; it contains no post-decision observation.",
+    "label_start": "FIFO simulation starts at arrival_ts = event_ts + configured latency."
+  },
+  "source_manifest": {
+    "scripts/build_l3_uniform_candidates.py": {
+      "bytes": 3500,
+      "sha256": "68381accd9c96e4c3db862cef71f4321653f0ce2799017b7b8b5572a8d760e05"
+    },
+    "scripts/build_l3_uniform_snapshots.py": {
+      "bytes": 3432,
+      "sha256": "2c9a042e8075c98c2728a7d72586580e99bbd40cea15b88a2c8bedc3e74c5241"
+    },
+    "scripts/audit_fifo_trap_v2.py": {
+      "bytes": 24690,
+      "sha256": "be812398f38fa2fce664551900fd520be9b4b29d6a803f08f5e2a404c04f484c"
+    },
+    "src/gc_mbo/binary.py": {
+      "bytes": 5172,
+      "sha256": "57b268f8b462115ac18f6b48ae4eeaf440a13dc6c144183484d751dc1d497a88"
+    },
+    "src/gc_mbo/rule_strategy.py": {
+      "bytes": 22992,
+      "sha256": "fa9dc6af1f5e824b6fafa7ed17ca4c55c9c45d2b162ecb8dd3fc3cdc06c77775"
+    },
+    "src/gc_mbo/l3_research.py": {
+      "bytes": 12391,
+      "sha256": "d870fc9a644944f775a79fab8165bf9bf3b6f60de0d2be20e20ac377b3cd90c1"
+    },
+    "src/gc_mbo/l3_rules.py": {
+      "bytes": 4219,
+      "sha256": "198873dae7f79b5fc3ae32072cf0b0bcec06929be2db3b2c80c063b0fe8c83dc"
+    },
+    "src/gc_mbo/seventh_l3.py": {
+      "bytes": 2321,
+      "sha256": "b5250a1dd1383b088f3f956c12f13e3c737dc7eebe927359de1639fadb9cf933"
+    },
+    "rust/gc-mbo/src/bin/seventh_l3.rs": {
+      "bytes": 45447,
+      "sha256": "588b182f0d577300326b1ac2ae12861679fa34e55ea033c02b23f1c7e11d1147"
+    },
+    "rust/gc-mbo/src/bin/fifo_horizon.rs": {
+      "bytes": 35863,
+      "sha256": "a3c9c7bc2f64de83530966702ce14d509028bdd21ff59ecdf460117ec4f6ed9b"
+    }
+  }
+}

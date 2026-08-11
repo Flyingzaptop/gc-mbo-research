@@ -1,0 +1,70 @@
+{
+  "mode": "shadow_or_demo_only",
+  "instrument": "cTrader XAUUSD",
+  "size_lots": 0.01,
+  "direction": "long_only",
+  "entry_execution": "current cTrader ask",
+  "exit_execution": "current cTrader bid",
+  "exit_seconds": 60,
+  "exit_timer_anchor": "confirmed broker entry fill timestamp; shadow replay uses modeled entry execution timestamp",
+  "position_limit": 1,
+  "execution_guards": {
+    "max_quote_age_ms": 3000,
+    "action_on_stale_quote": "skip that decision; evaluate a later eligible decision only after fresh BBO; delay due exit until fresh BBO"
+  },
+  "minimum_lstm_votes": 3,
+  "minimum_armed_wait_seconds": 30,
+  "minimum_retrace_ticks": 1.0,
+  "last_allowed_utc_hour": 15,
+  "commission": {
+    "type": "USD_PER_MILLION_USD",
+    "rate_usd_per_million_per_side": 25.0,
+    "position_units": 1.0,
+    "source": "read-only cTrader ProtoOASymbol metadata"
+  },
+  "signal_source": "most-liquid outright CME GC reconstructed MBO",
+  "feature_semantics": "side_resolved_v1_excludes_T_side_N_from_rolling_vwap",
+  "event": "armed 5-minute rolling VWAP excursion with at least 1 GC tick retrace",
+  "decision_cadence": "minute boundary using causal 1-second packets",
+  "allowed_utc_hours": "00:00 through 15:59",
+  "xgboost": {
+    "model_path": "artifacts/models/minute_boundary_xgb_v4/model_120s.ubj",
+    "best_iteration": 14,
+    "threshold": -0.07151313793438445
+  },
+  "context_lstm": [
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_v1/model.pt",
+      "threshold": 0.10691650390624963
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed43/model.pt",
+      "threshold": 0.04153788663903052
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed44/model.pt",
+      "threshold": 0.11883143352640085
+    }
+  ],
+  "consensus": "XGBoost and all 3 LSTM models must cross their thresholds for the first time on the same eligible minute",
+  "live_entry_gate": {
+    "reset_policy": "never",
+    "shadow_window": 20,
+    "requires_full_window": true,
+    "requires_trailing_net_pnl_above_usd": 0.0
+  },
+  "historical_exact_bbo": {
+    "trades": 14,
+    "net_pnl_usd": 35.13,
+    "win_rate_pct": 85.71,
+    "profit_factor": 106.104,
+    "max_drawdown_pct": 0.033,
+    "latency_1000ms_pnl_usd": 29.01,
+    "latency_2000ms_pnl_usd": 27.96,
+    "latency_5000ms_pnl_usd": 26.59,
+    "entry_only_latency_5000ms_pnl_usd": 22.47,
+    "exit_only_latency_5000ms_pnl_usd": 39.25,
+    "both_legs_latency_10000ms_pnl_usd": 30.02,
+    "entry_only_latency_10000ms_pnl_usd": 25.24
+  }
+}

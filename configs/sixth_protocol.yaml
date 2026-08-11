@@ -1,0 +1,73 @@
+experiment: 6
+name: executable_8t_vwap_fade_capacity
+status: development_frozen
+time_axis: ts_event
+development_months: [202606, 202607]
+final_holdout:
+  begins_after_protocol_freeze: true
+  minimum_sessions: 20
+  minimum_eligible_master_episodes: 2000
+  maximum_sessions: 40
+master_episode:
+  trigger_gap_ticks: 2
+  maximum_seconds: 120
+  repeated_crosses_create_episode: false
+  end_on: [exact_vwap_touch, contract_reset, invalid_book, administrative_horizon]
+vwap:
+  window_seconds: 300
+  event_time: true
+  update_on_trade: true
+  update_on_exact_expiry: true
+candidate_stream:
+  matching_engine_state: F_LAST
+  informative_cap_ms: 25
+  causal_snapshot_ms: 100
+  maximum_spread_ticks: 2
+  minimum_executable_distance_to_vwap_ticks: 8
+  minimum_seconds_to_scheduled_boundary: 30
+execution:
+  decision_latency_ms: 50
+  quantity_lots: 0.01
+  quantity_ounces: 1
+  target_ticks: 8
+  stop_ticks: 4
+  timeout_seconds: 30
+  entry: taker_bid_ask
+  exit: liquidation_bid_ask
+  exit_on_exact_vwap_contact: true
+  commission_usd_per_million_per_side: 25
+  slippage_usd: 0
+features:
+  blocks: [B0, B2]
+  B2_definition: frozen_from_experiment_5
+  B3_event: excluded
+model:
+  class: xgboost_gpu_regression
+  objective: reg:squarederror
+  seeds: [41, 43, 47, 53, 59]
+  ensemble: mean
+  candidate_weight: inverse_episode_candidate_count_then_equal_day
+development_validation:
+  method: rolling_origin_weekly_oof
+  minimum_folds: 5
+  calibration: affine_on_oof
+policy:
+  maximum_trades_per_episode: 1
+  entry_rule: first_calibrated_ev_above_threshold
+  threshold_usd: 0.02
+bootstrap:
+  unit: trading_day
+  repetitions: 10000
+  one_sided_confidence: 0.95
+development_fail_if:
+  - max_calibrated_oof_ev_lte_0.02
+  - zero_b2_policy_trades
+  - b2_oof_total_pnl_lte_0
+  - b2_oof_total_pnl_lte_b0
+  - eligible_master_episode_pct_lt_1
+prohibitions:
+  - real_or_demo_orders
+  - threshold_search
+  - alternate_targets_or_stops
+  - posthoc_session_or_side_filters
+  - final_holdout_peeking

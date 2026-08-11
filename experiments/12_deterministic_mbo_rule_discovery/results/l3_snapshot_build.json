@@ -1,0 +1,66 @@
+[
+  {
+    "month": 202510,
+    "candidates": 7551,
+    "matched": 7467,
+    "omitted": 84,
+    "matched_pct": 98.8875645609853,
+    "available_3600s": 7117
+  },
+  {
+    "month": 202511,
+    "candidates": 6106,
+    "matched": 5919,
+    "omitted": 187,
+    "matched_pct": 96.93743858499836,
+    "available_3600s": 5667
+  },
+  {
+    "month": 202512,
+    "candidates": 7259,
+    "matched": 7089,
+    "omitted": 170,
+    "matched_pct": 97.65807962529274,
+    "available_3600s": 6808
+  },
+  {
+    "month": 202601,
+    "candidates": 6606,
+    "matched": 6496,
+    "omitted": 110,
+    "matched_pct": 98.33484710868908,
+    "available_3600s": 6151
+  },
+  {
+    "month": 202602,
+    "candidates": 5245,
+    "matched": 5103,
+    "omitted": 142,
+    "matched_pct": 97.2926596758818,
+    "available_3600s": 4707
+  },
+  {
+    "month": 202603,
+    "candidates": 6789,
+    "matched": 6715,
+    "omitted": 74,
+    "matched_pct": 98.91000147297098,
+    "available_3600s": 6296
+  },
+  {
+    "month": 202604,
+    "candidates": 6819,
+    "matched": 6688,
+    "omitted": 131,
+    "matched_pct": 98.07889719900278,
+    "available_3600s": 6383
+  },
+  {
+    "month": 202605,
+    "candidates": 6439,
+    "matched": 6317,
+    "omitted": 122,
+    "matched_pct": 98.10529585339339,
+    "available_3600s": 6060
+  }
+]

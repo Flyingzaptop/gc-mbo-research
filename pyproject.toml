@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gc-mbo"
+version = "0.1.0"
+description = "Event-level Databento GC MBO research pipeline"
+requires-python = ">=3.12"
+dependencies = [
+  "ctrader-open-api==0.9.2",
+  "databento>=0.82,<0.83",
+  "lightgbm>=4.7,<4.8",
+  "matplotlib>=3.10,<3.11",
+  "numpy>=2.2",
+  "polars>=1.43,<1.44",
+  "pyarrow>=25,<26",
+  "scikit-learn>=1.9,<2",
+  "service-identity==24.2.0",
+  "torch>=2.13,<2.14",
+  "xgboost>=3.4,<3.5",
+]
+
+[project.scripts]
+gc-mbo = "gc_mbo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,99 @@
+{
+  "mode": "shadow_only_experimental_8seed_wait120_posthoc",
+  "instrument": "cTrader XAUUSD",
+  "size_lots": 0.01,
+  "direction": "long_only",
+  "entry_execution": "current cTrader ask",
+  "exit_execution": "current cTrader bid",
+  "exit_seconds": 60,
+  "exit_timer_anchor": "confirmed broker entry fill timestamp; shadow replay uses modeled entry execution timestamp",
+  "position_limit": 1,
+  "execution_guards": {
+    "max_quote_age_ms": 3000,
+    "action_on_stale_quote": "skip that decision; evaluate a later eligible decision only after fresh BBO; delay due exit until fresh BBO"
+  },
+  "minimum_lstm_votes": 8,
+  "minimum_armed_wait_seconds": 120,
+  "minimum_retrace_ticks": 1.0,
+  "last_allowed_utc_hour": 15,
+  "commission": {
+    "type": "USD_PER_MILLION_USD",
+    "rate_usd_per_million_per_side": 25.0,
+    "position_units": 1.0,
+    "source": "read-only cTrader ProtoOASymbol metadata"
+  },
+  "signal_source": "most-liquid outright CME GC reconstructed MBO",
+  "feature_semantics": "side_resolved_v1_excludes_T_side_N_from_rolling_vwap",
+  "event": "armed 5-minute rolling VWAP excursion with at least 1 GC tick retrace",
+  "decision_cadence": "minute boundary using causal 1-second packets",
+  "allowed_utc_hours": "00:00 through 15:59",
+  "xgboost": {
+    "model_path": "artifacts/models/minute_boundary_xgb_v4/model_120s.ubj",
+    "best_iteration": 14,
+    "threshold": -0.07151313793438445
+  },
+  "context_lstm": [
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_v1/model.pt",
+      "threshold": 0.10691650390624963
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed43/model.pt",
+      "threshold": 0.04153788663903052
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed44/model.pt",
+      "threshold": 0.11883143352640085
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed45/model.pt",
+      "threshold": 0.08454578899515164
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed46/model.pt",
+      "threshold": 0.07543556371228455
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed47/model.pt",
+      "threshold": 0.37838850350215525
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed48/model.pt",
+      "threshold": 0.41400050511853603
+    },
+    {
+      "model_path": "artifacts/models/minute_boundary_lstm_seed49/model.pt",
+      "threshold": 0.21420391635237068
+    }
+  ],
+  "consensus": "XGBoost and all 8 independently initialized LSTM models must cross their thresholds for the first time on the same eligible minute",
+  "live_entry_gate": {
+    "reset_policy": "never",
+    "shadow_window": 20,
+    "requires_full_window": true,
+    "requires_trailing_net_pnl_above_usd": 0.0
+  },
+  "historical_exact_bbo": {
+    "warning": "Seven wait floors were inspected post hoc; shadow-only until a new untouched month.",
+    "trades": 5,
+    "net_pnl_usd": 15.52,
+    "win_rate_pct": 100.0,
+    "profit_factor": null,
+    "max_drawdown_pct": 0.0,
+    "latency_1000ms_pnl_usd": 11.63,
+    "latency_2000ms_pnl_usd": 12.44,
+    "latency_5000ms_pnl_usd": 13.57
+  },
+  "expanding_walk_forward_exact": {
+    "warning": "Post-hoc wait-floor sensitivity; not a pristine prospective selection.",
+    "trades": 24,
+    "net_pnl_usd": 60.48,
+    "positive_test_months": 3,
+    "test_months": 3,
+    "profit_factor": 2.925,
+    "max_drawdown_pct": 0.91,
+    "bootstrap_fraction_nonpositive": 0.0764,
+    "continuous_trailing20_gate_live_trades": 4,
+    "continuous_trailing20_gate_net_pnl_usd": -1.0
+  }
+}

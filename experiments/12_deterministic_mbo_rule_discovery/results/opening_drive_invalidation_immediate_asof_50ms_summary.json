@@ -1,0 +1,370 @@
+{
+  "ret_00": {
+    "train": {
+      "trades": 28,
+      "total_pnl_usd": -28.600000000000364,
+      "mean_pnl_usd": -1.0214285714285845,
+      "win_rate": 0.7142857142857143,
+      "profit_factor": 0.8194444444444412,
+      "positive_months": 4,
+      "months": 8,
+      "worst_month_usd": -53.80000000000064,
+      "worst_trade_usd": -39.79999999999927,
+      "best_trade_usd": 20.0,
+      "largest_winner_share": 0.15408320493066396,
+      "minimum_cadence_mae_usd": -40.899999999999636,
+      "median_duration_seconds": 822.003881465,
+      "maximum_exit_spread_ticks": 10.0,
+      "exit_reasons": {
+        "opening_drive_invalidation": 6,
+        "profit_trail": 21,
+        "time_or_block": 1
+      }
+    },
+    "validation": {
+      "trades": 3,
+      "total_pnl_usd": 4.800000000000182,
+      "mean_pnl_usd": 1.6000000000000607,
+      "win_rate": 1.0,
+      "profit_factor": null,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 4.800000000000182,
+      "worst_trade_usd": 0.8999999999996362,
+      "best_trade_usd": 2.300000000000182,
+      "largest_winner_share": 0.4791666666666864,
+      "minimum_cadence_mae_usd": -3.899999999999636,
+      "median_duration_seconds": 222.983042446,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "profit_trail": 3
+      }
+    },
+    "test": {
+      "trades": 3,
+      "total_pnl_usd": 13.299999999999727,
+      "mean_pnl_usd": 4.433333333333242,
+      "win_rate": 0.6666666666666666,
+      "profit_factor": 5.290322580645199,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 13.299999999999727,
+      "worst_trade_usd": -3.099999999999909,
+      "best_trade_usd": 14.699999999999818,
+      "largest_winner_share": 0.8963414634146429,
+      "minimum_cadence_mae_usd": -12.199999999999818,
+      "median_duration_seconds": 2980.257902974,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "profit_trail": 2,
+        "time_or_block": 1
+      }
+    }
+  },
+  "ret_25": {
+    "train": {
+      "trades": 28,
+      "total_pnl_usd": -19.700000000000728,
+      "mean_pnl_usd": -0.7035714285714546,
+      "win_rate": 0.6785714285714286,
+      "profit_factor": 0.8663500678425999,
+      "positive_months": 3,
+      "months": 8,
+      "worst_month_usd": -41.099999999999454,
+      "worst_trade_usd": -40.19999999999982,
+      "best_trade_usd": 20.0,
+      "largest_winner_share": 0.15661707126076876,
+      "minimum_cadence_mae_usd": -40.19999999999982,
+      "median_duration_seconds": 739.973381569,
+      "maximum_exit_spread_ticks": 10.0,
+      "exit_reasons": {
+        "opening_drive_invalidation": 8,
+        "profit_trail": 20
+      }
+    },
+    "validation": {
+      "trades": 3,
+      "total_pnl_usd": 4.800000000000182,
+      "mean_pnl_usd": 1.6000000000000607,
+      "win_rate": 1.0,
+      "profit_factor": null,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 4.800000000000182,
+      "worst_trade_usd": 0.8999999999996362,
+      "best_trade_usd": 2.300000000000182,
+      "largest_winner_share": 0.4791666666666864,
+      "minimum_cadence_mae_usd": -3.899999999999636,
+      "median_duration_seconds": 222.983042446,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "profit_trail": 3
+      }
+    },
+    "test": {
+      "trades": 3,
+      "total_pnl_usd": 13.299999999999727,
+      "mean_pnl_usd": 4.433333333333242,
+      "win_rate": 0.6666666666666666,
+      "profit_factor": 5.290322580645199,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 13.299999999999727,
+      "worst_trade_usd": -3.099999999999909,
+      "best_trade_usd": 14.699999999999818,
+      "largest_winner_share": 0.8963414634146429,
+      "minimum_cadence_mae_usd": -12.199999999999818,
+      "median_duration_seconds": 2980.257902974,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "profit_trail": 2,
+        "time_or_block": 1
+      }
+    }
+  },
+  "ret_50": {
+    "train": {
+      "trades": 28,
+      "total_pnl_usd": 11.300000000000637,
+      "mean_pnl_usd": 0.4035714285714513,
+      "win_rate": 0.6428571428571429,
+      "profit_factor": 1.100892857142865,
+      "positive_months": 5,
+      "months": 8,
+      "worst_month_usd": -27.99999999999909,
+      "worst_trade_usd": -27.099999999999454,
+      "best_trade_usd": 20.0,
+      "largest_winner_share": 0.16220600162206217,
+      "minimum_cadence_mae_usd": -27.199999999999818,
+      "median_duration_seconds": 694.982457862,
+      "maximum_exit_spread_ticks": 10.0,
+      "exit_reasons": {
+        "opening_drive_invalidation": 9,
+        "profit_trail": 19
+      }
+    },
+    "validation": {
+      "trades": 3,
+      "total_pnl_usd": 4.800000000000182,
+      "mean_pnl_usd": 1.6000000000000607,
+      "win_rate": 1.0,
+      "profit_factor": null,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 4.800000000000182,
+      "worst_trade_usd": 0.8999999999996362,
+      "best_trade_usd": 2.300000000000182,
+      "largest_winner_share": 0.4791666666666864,
+      "minimum_cadence_mae_usd": -3.899999999999636,
+      "median_duration_seconds": 222.983042446,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "profit_trail": 3
+      }
+    },
+    "test": {
+      "trades": 3,
+      "total_pnl_usd": 2.9999999999995453,
+      "mean_pnl_usd": 0.9999999999998485,
+      "win_rate": 0.3333333333333333,
+      "profit_factor": 1.2564102564102115,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 2.9999999999995453,
+      "worst_trade_usd": -8.600000000000364,
+      "best_trade_usd": 14.699999999999818,
+      "largest_winner_share": 1.0,
+      "minimum_cadence_mae_usd": -12.199999999999818,
+      "median_duration_seconds": 966.016647394,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "opening_drive_invalidation": 1,
+        "profit_trail": 1,
+        "time_or_block": 1
+      }
+    }
+  },
+  "ret_75": {
+    "train": {
+      "trades": 28,
+      "total_pnl_usd": -7.400000000000546,
+      "mean_pnl_usd": -0.2642857142857338,
+      "win_rate": 0.4642857142857143,
+      "profit_factor": 0.9258517034068077,
+      "positive_months": 4,
+      "months": 8,
+      "worst_month_usd": -15.099999999999454,
+      "worst_trade_usd": -14.199999999999818,
+      "best_trade_usd": 20.0,
+      "largest_winner_share": 0.21645021645021945,
+      "minimum_cadence_mae_usd": -14.399999999999636,
+      "median_duration_seconds": 534.914279653,
+      "maximum_exit_spread_ticks": 10.0,
+      "exit_reasons": {
+        "opening_drive_invalidation": 14,
+        "profit_trail": 14
+      }
+    },
+    "validation": {
+      "trades": 3,
+      "total_pnl_usd": 4.800000000000182,
+      "mean_pnl_usd": 1.6000000000000607,
+      "win_rate": 1.0,
+      "profit_factor": null,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 4.800000000000182,
+      "worst_trade_usd": 0.8999999999996362,
+      "best_trade_usd": 2.300000000000182,
+      "largest_winner_share": 0.4791666666666864,
+      "minimum_cadence_mae_usd": -3.899999999999636,
+      "median_duration_seconds": 222.983042446,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "profit_trail": 3
+      }
+    },
+    "test": {
+      "trades": 3,
+      "total_pnl_usd": 2.1999999999993634,
+      "mean_pnl_usd": 0.7333333333331211,
+      "win_rate": 0.3333333333333333,
+      "profit_factor": 1.1759999999999426,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 2.1999999999993634,
+      "worst_trade_usd": -7.400000000000091,
+      "best_trade_usd": 14.699999999999818,
+      "largest_winner_share": 1.0,
+      "minimum_cadence_mae_usd": -10.599999999999454,
+      "median_duration_seconds": 331.922201962,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "opening_drive_invalidation": 2,
+        "profit_trail": 1
+      }
+    }
+  },
+  "ret_90": {
+    "train": {
+      "trades": 28,
+      "total_pnl_usd": -43.50000000000091,
+      "mean_pnl_usd": -1.553571428571461,
+      "win_rate": 0.25,
+      "profit_factor": 0.4268774703557165,
+      "positive_months": 2,
+      "months": 8,
+      "worst_month_usd": -12.300000000000182,
+      "worst_trade_usd": -7.5,
+      "best_trade_usd": 10.399999999999636,
+      "largest_winner_share": 0.320987654320989,
+      "minimum_cadence_mae_usd": -7.899999999999636,
+      "median_duration_seconds": 65.118666465,
+      "maximum_exit_spread_ticks": 8.0,
+      "exit_reasons": {
+        "opening_drive_invalidation": 21,
+        "profit_trail": 7
+      }
+    },
+    "validation": {
+      "trades": 3,
+      "total_pnl_usd": 0.5,
+      "mean_pnl_usd": 0.16666666666666666,
+      "win_rate": 0.6666666666666666,
+      "profit_factor": 1.1851851851851976,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 0.5,
+      "worst_trade_usd": -2.699999999999818,
+      "best_trade_usd": 2.300000000000182,
+      "largest_winner_share": 0.7187500000000977,
+      "minimum_cadence_mae_usd": -3.300000000000182,
+      "median_duration_seconds": 151.99920403,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "opening_drive_invalidation": 1,
+        "profit_trail": 2
+      }
+    },
+    "test": {
+      "trades": 3,
+      "total_pnl_usd": -12.799999999999727,
+      "mean_pnl_usd": -4.266666666666576,
+      "win_rate": 0.0,
+      "profit_factor": 0.0,
+      "positive_months": 0,
+      "months": 1,
+      "worst_month_usd": -12.799999999999727,
+      "worst_trade_usd": -6.699999999999818,
+      "best_trade_usd": -2.5,
+      "largest_winner_share": null,
+      "minimum_cadence_mae_usd": -6.699999999999818,
+      "median_duration_seconds": 47.257339338,
+      "maximum_exit_spread_ticks": 4.0,
+      "exit_reasons": {
+        "opening_drive_invalidation": 3
+      }
+    }
+  },
+  "ret_none": {
+    "train": {
+      "trades": 28,
+      "total_pnl_usd": 42.00000000000091,
+      "mean_pnl_usd": 1.5000000000000324,
+      "win_rate": 0.75,
+      "profit_factor": 1.4233870967742093,
+      "positive_months": 6,
+      "months": 8,
+      "worst_month_usd": -40.69999999999891,
+      "worst_trade_usd": -39.79999999999927,
+      "best_trade_usd": 20.0,
+      "largest_winner_share": 0.14164305949008563,
+      "minimum_cadence_mae_usd": -44.09999999999991,
+      "median_duration_seconds": 908.026045026,
+      "maximum_exit_spread_ticks": 10.0,
+      "exit_reasons": {
+        "profit_trail": 22,
+        "time_or_block": 6
+      }
+    },
+    "validation": {
+      "trades": 3,
+      "total_pnl_usd": 4.800000000000182,
+      "mean_pnl_usd": 1.6000000000000607,
+      "win_rate": 1.0,
+      "profit_factor": null,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 4.800000000000182,
+      "worst_trade_usd": 0.8999999999996362,
+      "best_trade_usd": 2.300000000000182,
+      "largest_winner_share": 0.4791666666666864,
+      "minimum_cadence_mae_usd": -3.899999999999636,
+      "median_duration_seconds": 222.983042446,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "profit_trail": 3
+      }
+    },
+    "test": {
+      "trades": 3,
+      "total_pnl_usd": 13.299999999999727,
+      "mean_pnl_usd": 4.433333333333242,
+      "win_rate": 0.6666666666666666,
+      "profit_factor": 5.290322580645199,
+      "positive_months": 1,
+      "months": 1,
+      "worst_month_usd": 13.299999999999727,
+      "worst_trade_usd": -3.099999999999909,
+      "best_trade_usd": 14.699999999999818,
+      "largest_winner_share": 0.8963414634146429,
+      "minimum_cadence_mae_usd": -12.199999999999818,
+      "median_duration_seconds": 2980.257902974,
+      "maximum_exit_spread_ticks": 5.0,
+      "exit_reasons": {
+        "profit_trail": 2,
+        "time_or_block": 1
+      }
+    }
+  }
+}

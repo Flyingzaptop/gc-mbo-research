@@ -1,0 +1,140 @@
+{
+  "exit_rules": 37,
+  "top": [
+    {
+      "exit_id": "trail_a50_t30_h60",
+      "trades": 31,
+      "total_pnl": 78.79999999999973,
+      "mean_pnl": 2.541935483870959,
+      "profit_factor": 2.125714285714282,
+      "positive_months": 7,
+      "worst_month": -46.899999999999636
+    },
+    {
+      "exit_id": "trail_a50_t10_h60",
+      "trades": 31,
+      "total_pnl": 70.29999999999836,
+      "mean_pnl": 2.267741935483818,
+      "profit_factor": 2.004285714285691,
+      "positive_months": 7,
+      "worst_month": -44.69999999999982
+    },
+    {
+      "exit_id": "trail_a50_t20_h60",
+      "trades": 31,
+      "total_pnl": 67.699999999998,
+      "mean_pnl": 2.183870967741871,
+      "profit_factor": 1.9671428571428287,
+      "positive_months": 7,
+      "worst_month": -45.80000000000018
+    },
+    {
+      "exit_id": "trail_a20_t10_h60",
+      "trades": 31,
+      "total_pnl": 1.6999999999984539,
+      "mean_pnl": 0.05483870967736948,
+      "profit_factor": 1.0210656753407492,
+      "positive_months": 7,
+      "worst_month": -47.399999999999636
+    },
+    {
+      "exit_id": "time_120",
+      "trades": 31,
+      "total_pnl": 258.80000000000155,
+      "mean_pnl": 8.348387096774243,
+      "profit_factor": 1.8772881355932256,
+      "positive_months": 6,
+      "worst_month": -77.09999999999945
+    },
+    {
+      "exit_id": "time_180",
+      "trades": 31,
+      "total_pnl": 257.09999999999945,
+      "mean_pnl": 8.293548387096756,
+      "profit_factor": 1.666580243712729,
+      "positive_months": 6,
+      "worst_month": -74.69999999999982
+    },
+    {
+      "exit_id": "time_90",
+      "trades": 31,
+      "total_pnl": 178.29999999999973,
+      "mean_pnl": 5.751612903225798,
+      "profit_factor": 1.6293681609601125,
+      "positive_months": 6,
+      "worst_month": -73.39999999999964
+    },
+    {
+      "exit_id": "time_60",
+      "trades": 31,
+      "total_pnl": 110.60000000000218,
+      "mean_pnl": 3.5677419354839413,
+      "profit_factor": 1.446507872426332,
+      "positive_months": 6,
+      "worst_month": -86.29999999999927
+    },
+    {
+      "exit_id": "trail_a50_t50_h60",
+      "trades": 31,
+      "total_pnl": 86.39999999999964,
+      "mean_pnl": 2.787096774193537,
+      "profit_factor": 2.199999999999995,
+      "positive_months": 6,
+      "worst_month": -47.599999999999454
+    },
+    {
+      "exit_id": "trail_a20_t10_h180",
+      "trades": 31,
+      "total_pnl": -8.500000000001364,
+      "mean_pnl": -0.2741935483871408,
+      "profit_factor": 0.917073170731694,
+      "positive_months": 6,
+      "worst_month": -68.59999999999945
+    },
+    {
+      "exit_id": "trail_a20_t20_h180",
+      "trades": 31,
+      "total_pnl": -26.100000000002183,
+      "mean_pnl": -0.8419354838710381,
+      "profit_factor": 0.7492795389048812,
+      "positive_months": 6,
+      "worst_month": -68.59999999999945
+    },
+    {
+      "exit_id": "trail_a50_t50_h180",
+      "trades": 31,
+      "total_pnl": 24.599999999999,
+      "mean_pnl": 0.7935483870967419,
+      "profit_factor": 1.1733615221987244,
+      "positive_months": 5,
+      "worst_month": -68.79999999999927
+    },
+    {
+      "exit_id": "trail_a50_t30_h180",
+      "trades": 31,
+      "total_pnl": 17.100000000000364,
+      "mean_pnl": 0.5516129032258182,
+      "profit_factor": 1.1222301644031476,
+      "positive_months": 5,
+      "worst_month": -68.09999999999945
+    },
+    {
+      "exit_id": "trail_a50_t10_h180",
+      "trades": 31,
+      "total_pnl": 11.999999999998636,
+      "mean_pnl": 0.38709677419350436,
+      "profit_factor": 1.0857755539671097,
+      "positive_months": 5,
+      "worst_month": -65.89999999999964
+    },
+    {
+      "exit_id": "trail_a50_t20_h180",
+      "trades": 31,
+      "total_pnl": 6.09999999999809,
+      "mean_pnl": 0.19677419354832548,
+      "profit_factor": 1.0436025732666054,
+      "positive_months": 5,
+      "worst_month": -67.0
+    }
+  ]
+}

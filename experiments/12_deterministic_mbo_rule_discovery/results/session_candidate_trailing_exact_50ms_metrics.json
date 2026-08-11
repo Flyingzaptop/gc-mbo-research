@@ -1,0 +1,41 @@
+{
+  "train": {
+    "trades": 31,
+    "total_pnl_usd": 30.500000000001364,
+    "mean_pnl_usd": 0.9838709677419795,
+    "win_rate": 0.7096774193548387,
+    "profit_factor": 1.2613538988860478,
+    "max_trade_equity_drawdown_usd": 48.69999999999891,
+    "worst_trade": -39.099999999999454,
+    "best_trade": 20.0,
+    "worst_cadence_mae_usd": -44.09999999999991,
+    "median_duration_seconds": 888.977159398,
+    "profit_trail_exits": 25
+  },
+  "validation": {
+    "trades": 3,
+    "total_pnl_usd": 14.00000000000091,
+    "mean_pnl_usd": 4.66666666666697,
+    "win_rate": 1.0,
+    "profit_factor": null,
+    "max_trade_equity_drawdown_usd": 0.0,
+    "worst_trade": 1.6000000000003638,
+    "best_trade": 8.600000000000364,
+    "worst_cadence_mae_usd": -3.899999999999636,
+    "median_duration_seconds": 650.339983552,
+    "profit_trail_exits": 3
+  },
+  "test": {
+    "trades": 3,
+    "total_pnl_usd": 13.399999999999636,
+    "mean_pnl_usd": 4.466666666666545,
+    "win_rate": 0.6666666666666666,
+    "profit_factor": 5.466666666666545,
+    "max_trade_equity_drawdown_usd": 3.0,
+    "worst_trade": -3.0,
+    "best_trade": 14.699999999999818,
+    "worst_cadence_mae_usd": -12.199999999999818,
+    "median_duration_seconds": 2979.986277196,
+    "profit_trail_exits": 2
+  }
+}

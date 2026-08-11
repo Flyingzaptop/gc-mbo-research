@@ -1,0 +1,183 @@
+{
+  "protocol": {
+    "rolling_window_seconds": 1200,
+    "projection_horizons_seconds": [
+      60,
+      120,
+      180,
+      240,
+      300
+    ],
+    "projection_assumption": "flat-current-Mid with recent-60s mean volume rate",
+    "primary": {
+      "maximum_projection_fan_gap_ticks": 1.0,
+      "minimum_absolute_price_gap_ticks": 20.0,
+      "minimum_persistence_seconds": 10
+    },
+    "warning": "Causal geometry screen only; no trading outcome is implied."
+  },
+  "primary": {
+    "train": {
+      "segments": 1322,
+      "active_days": 200,
+      "segments_per_active_day": 6.61,
+      "median_duration_seconds": 15.0,
+      "median_max_price_gap_ticks": 28.681808471679688,
+      "p90_max_price_gap_ticks": 43.351707458496094
+    },
+    "validation": {
+      "segments": 188,
+      "active_days": 23,
+      "segments_per_active_day": 8.173913043478262,
+      "median_duration_seconds": 14.0,
+      "median_max_price_gap_ticks": 28.984689712524414,
+      "p90_max_price_gap_ticks": 40.17202377319336
+    },
+    "test": {
+      "segments": 216,
+      "active_days": 23,
+      "segments_per_active_day": 9.391304347826088,
+      "median_duration_seconds": 16.0,
+      "median_max_price_gap_ticks": 28.141277313232422,
+      "p90_max_price_gap_ticks": 39.191429138183594
+    }
+  },
+  "sensitivity": {
+    "flat_0.25_price_10": {
+      "train": 66,
+      "validation": 7,
+      "test": 16
+    },
+    "flat_0.25_price_20": {
+      "train": 10,
+      "validation": 1,
+      "test": 5
+    },
+    "flat_0.25_price_30": {
+      "train": 6,
+      "validation": 0,
+      "test": 1
+    },
+    "flat_0.25_price_50": {
+      "train": 0,
+      "validation": 0,
+      "test": 0
+    },
+    "flat_0.5_price_10": {
+      "train": 765,
+      "validation": 95,
+      "test": 154
+    },
+    "flat_0.5_price_20": {
+      "train": 149,
+      "validation": 24,
+      "test": 41
+    },
+    "flat_0.5_price_30": {
+      "train": 39,
+      "validation": 4,
+      "test": 6
+    },
+    "flat_0.5_price_50": {
+      "train": 2,
+      "validation": 1,
+      "test": 0
+    },
+    "flat_1_price_10": {
+      "train": 4597,
+      "validation": 603,
+      "test": 806
+    },
+    "flat_1_price_20": {
+      "train": 1322,
+      "validation": 188,
+      "test": 216
+    },
+    "flat_1_price_30": {
+      "train": 380,
+      "validation": 52,
+      "test": 48
+    },
+    "flat_1_price_50": {
+      "train": 47,
+      "validation": 2,
+      "test": 4
+    },
+    "flat_2_price_10": {
+      "train": 15143,
+      "validation": 2090,
+      "test": 2270
+    },
+    "flat_2_price_20": {
+      "train": 5563,
+      "validation": 797,
+      "test": 734
+    },
+    "flat_2_price_30": {
+      "train": 2006,
+      "validation": 282,
+      "test": 232
+    },
+    "flat_2_price_50": {
+      "train": 344,
+      "validation": 46,
+      "test": 39
+    }
+  },
+  "plots": [
+    {
+      "month": 202606,
+      "segment_local_index": 102,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\example_01.png"
+    },
+    {
+      "month": 202606,
+      "segment_local_index": 180,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\example_02.png"
+    },
+    {
+      "month": 202606,
+      "segment_local_index": 134,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\example_03.png"
+    },
+    {
+      "month": 202606,
+      "segment_local_index": 75,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\example_04.png"
+    },
+    {
+      "month": 202606,
+      "segment_local_index": 33,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\example_05.png"
+    },
+    {
+      "month": 202607,
+      "segment_local_index": 192,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\example_06.png"
+    },
+    {
+      "month": 202607,
+      "segment_local_index": 42,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\example_07.png"
+    },
+    {
+      "month": 202607,
+      "segment_local_index": 26,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\example_08.png"
+    },
+    {
+      "month": 202607,
+      "segment_local_index": 181,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\example_09.png"
+    },
+    {
+      "month": 202607,
+      "segment_local_index": 62,
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\example_10.png"
+    },
+    {
+      "kind": "summary",
+      "path": "C:\\Users\\r3d_flzp\\Desktop\\trading\\artifacts\\plots\\flat_projected_vwap_20m\\summary.png"
+    }
+  ]
+}

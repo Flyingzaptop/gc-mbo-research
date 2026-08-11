@@ -1,0 +1,31 @@
+name: seventh_true_l3_positive_tail_revised_fill
+version: 2
+development_months: [202606, 202607]
+parent_experiment_6_sha256: A3731E83008F0CFB5A685BB507CC9BEBCE8D5D41BC9834F073DCBCA6681B08E5
+parent_experiment_7_audit_sha256: DCE39F434BB8F1590DAEF81CBB673415386E8B5E8520578A90E9E94333509373
+amendment_only:
+  - resolve informational F against event preimage, same-event state, and tombstones
+  - quarantine causal 2s windows after true-orphan F symmetrically from B2 and B3_L3
+frozen_economics:
+  candidate_stream_ms: [25, 100]
+  latency_ms: 50
+  distance_to_vwap_ticks: 8
+  max_spread_ticks: 2
+  target_ticks: 8
+  stop_ticks: 4
+  timeout_seconds: 30
+  quantity_oz: 1
+  commission_usd_per_million_per_side: 25
+target: "NetPnL > 0.02 USD on executed candidates"
+blocks: [B2, B3_L3]
+model:
+  type: xgboost_binary_logistic
+  seeds: [41, 43, 47, 53, 59]
+  scale_pos_weight: 1
+primary_coverage_pct: 1
+rolling_origin:
+  calibration_trading_days: 5
+  validation_trading_days: 5
+  embargo_seconds: 150
+bootstrap_day_blocks: 10000
+

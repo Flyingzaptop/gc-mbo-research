@@ -1,0 +1,127 @@
+[
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202601,
+    "train_months": [
+      202510,
+      202511,
+      202512
+    ],
+    "lower": -0.06462575250102462,
+    "upper": 0.0735282111342278,
+    "training_target_rows": 315375
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202602,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601
+    ],
+    "lower": -0.060443325297496964,
+    "upper": 0.07767970020872196,
+    "training_target_rows": 411036
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202603,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602
+    ],
+    "lower": -0.05306024256207282,
+    "upper": 0.07615864495495468,
+    "training_target_rows": 472066
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202604,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603
+    ],
+    "lower": -0.04596715679769902,
+    "upper": 0.0827823191762607,
+    "training_target_rows": 563745
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202605,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604
+    ],
+    "lower": -0.046689880019834,
+    "upper": 0.07414915182979616,
+    "training_target_rows": 666935
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202606,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604,
+      202605
+    ],
+    "lower": -0.04679734808582512,
+    "upper": 0.07166481806933521,
+    "training_target_rows": 765942
+  },
+  {
+    "scheme": "walk_forward",
+    "eval_month": 202607,
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604,
+      202605,
+      202606
+    ],
+    "lower": -0.04880086900028204,
+    "upper": 0.06639990025734815,
+    "training_target_rows": 876914
+  },
+  {
+    "scheme": "frozen",
+    "eval_months": [
+      202606,
+      202607
+    ],
+    "train_months": [
+      202510,
+      202511,
+      202512,
+      202601,
+      202602,
+      202603,
+      202604,
+      202605
+    ],
+    "lower": -0.04679734808582512,
+    "upper": 0.07166481806933521,
+    "training_target_rows": 765942
+  }
+]
